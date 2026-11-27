@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common Gamepad and Dialog Strings -->
+    <string name="settings_close">Закрыть</string>
+    <string name="cd_drag_reorder">Перетащите для изменения порядка</string>
+    <string name="gamepad_action_save">Сохранить</string>
+    <string name="gamepad_action_save_and_exit">Сохранить и выйти</string>
+    <string name="gamepad_action_save_and_exit_desc">Применить и сохранить изменения</string>
+    <string name="gamepad_action_discard_and_exit">Сбросить и выйти</string>
+    <string name="gamepad_action_discard_and_exit_desc">Отменить изменения и выйти</string>
+    <string name="gamepad_action_discard">Сбросить</string>
+    <string name="gamepad_action_confirm">Подтвердить</string>
+    <string name="gamepad_action_delete">Удалить</string>
+    <string name="gamepad_action_move">Переместить</string>
+    <string name="gamepad_action_moving">Перемещение</string>
+    <string name="gamepad_previous">Назад</string>
+    <string name="gamepad_next">Далее</string>
+    <string name="gamepad_toggle_on">ВКЛ</string>
+    <string name="gamepad_toggle_off">ВЫКЛ</string>
+    <string name="gamepad_color_option">Вариант цвета %1$d</string>
+    <string name="gamepad_color_selected">Выбрано</string>
+    <string name="gamepad_search_placeholder">Поиск</string>
+    <string name="gamepad_search_clear">Очистить поиск</string>
+    <string name="gamepad_category_all">Все</string>
+    <string name="gamepad_slider_fine_adjustment_toast">Используйте L2/R2 для точной настройки</string>
+    <string name="gamepad_reorder_empty">Нет элементов для изменения порядка</string>
+</resources>

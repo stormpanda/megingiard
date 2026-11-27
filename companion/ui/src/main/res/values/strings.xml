@@ -277,6 +277,7 @@ Open Settings to create a layout.</string>
     <string name="settings_language_system">System default</string>
     <string name="settings_language_en">English</string>
     <string name="settings_language_de">Deutsch</string>
+    <string name="settings_language_ru">Русский</string>
     <string name="settings_language_zh_tw">繁體中文</string>
     <string name="settings_log_level">Log Level</string>
     <string name="settings_gamepad_swap_face_buttons">Swap face button labels (A/B and X/Y)</string>
@@ -505,7 +506,7 @@ Open Settings to create a layout.</string>
     <!-- Help menu strings for Layout settings -->
 
     <!-- Help menu strings for Background settings -->
-    <string name="help_bg_settings_dimming_desc">Dim the background image using the slider. Dimming ranges from 0% (no dimming) to 90% (maximum dimming) to keep buttons visible.</string>
+    <string name="help_bg_settings_dimming_desc" formatted="false">Dim the background image using the slider. Dimming ranges from 0% (no dimming) to 90% (maximum dimming) to keep buttons visible.</string>
 
     <!-- MacroListEditor -->
     <!-- %1$d = step count, %2$s = total duration text -->
@@ -855,7 +856,7 @@ Open Settings to create a layout.</string>
 
     <!-- Global Settings card descriptions -->
     <string name="help_settings_overlay_position_desc">Recommended if your hand grip naturally rests near the bottom of the device, making the Quick Menu easier to swipe open without shifting your thumbs.</string>
-    <string name="help_settings_language_desc">Changes the language of all app menus, overlays, and help tutorials. Choose English, German, or Traditional Chinese depending on your preference.</string>
+    <string name="help_settings_language_desc">Changes the language of all app menus, overlays, and help tutorials. Choose English, German, Russian, or Traditional Chinese depending on your preference.</string>
     <string name="help_settings_theme_desc">Choose from %1$d distinct visual themes including %2$s.</string>
     <string name="help_settings_export_desc">Creates a complete backup of your custom profiles and configurations. Recommended before performing app updates or resetting settings.</string>
     <string name="help_settings_export_profile_desc">Exports a single profile to share via another app or save as a .mgrd file without exposing your entire app configuration.</string>

@@ -582,6 +582,7 @@ class MainActivity : ComponentActivity() {
                         AppLanguage.SYSTEM -> LocaleList.getEmptyLocaleList()
                         AppLanguage.EN -> LocaleList(Locale.ENGLISH)
                         AppLanguage.DE -> LocaleList(Locale.GERMAN)
+                        AppLanguage.RU -> LocaleList(Locale.forLanguageTag("ru"))
                         AppLanguage.ZH_TW -> LocaleList(Locale.TRADITIONAL_CHINESE)
                     }
                 val localeManager = getSystemService(LocaleManager::class.java)

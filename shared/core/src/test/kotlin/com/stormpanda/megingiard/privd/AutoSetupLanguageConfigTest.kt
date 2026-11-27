@@ -3,6 +3,7 @@ package com.stormpanda.megingiard.privd
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.util.Locale
 
@@ -54,6 +55,20 @@ class AutoSetupLanguageConfigTest {
     }
 
     @Test
+    fun fromLocale_returnsCountrySpecificRussianConfig() {
+        val config = AutoSetupLanguageConfig.fromLocale(Locale("ru", "RU"))
+        assertEquals("ru-RU", config.localeTag)
+        assertEquals("ru", config.languageCode)
+        assertEquals("Номер сборки", config.buildNumberQueryAndKeyword)
+        assertEquals("Отладка по Wi-Fi", config.wirelessDebuggingQueryAndKeyword)
+        assertEquals("Отладка по USB", config.usbDebuggingQueryAndKeyword)
+        assertTrue(config.pairDeviceKeywords.contains("подключить устройство с помощью кода подключения"))
+        assertTrue(config.developerOptionsKeywords.contains("для разработчиков"))
+        assertEquals("ru-RU", AutoSetupLanguageConfig.fromLocale(Locale.forLanguageTag("ru")).localeTag)
+        assertEquals("ru-RU", AutoSetupLanguageConfig.fromLocale(Locale("ru", "BY")).localeTag)
+    }
+
+    @Test
     fun fromLocale_fallsBackForUnsupportedLocales() {
         assertEquals("en-US", AutoSetupLanguageConfig.fromLocale(Locale.ITALY).localeTag)
         assertEquals("en-US", AutoSetupLanguageConfig.fromLocale(Locale.JAPAN).localeTag)
@@ -70,6 +85,8 @@ class AutoSetupLanguageConfigTest {
                 "fr-FR" to "fr-FR",
                 "fr-CA" to "fr-CA",
                 "en-GB" to "en-GB",
+                "ru-RU" to "ru-RU",
+                "ru-BY" to "ru-RU",
             )
         for ((tag, exp) in expected) {
             assertEquals(exp, AutoSetupLanguageConfig.fromLanguageTag(tag).localeTag)
@@ -78,20 +95,20 @@ class AutoSetupLanguageConfigTest {
 
     @Test
     fun fromLocaleOrNull_returnsNullForUnsupportedLocales() {
-        listOf(Locale.ITALY, Locale.JAPAN, Locale.SIMPLIFIED_CHINESE, Locale("ru", "RU")).forEach {
+        listOf(Locale.ITALY, Locale.JAPAN, Locale.SIMPLIFIED_CHINESE, Locale.KOREA).forEach {
             assertNull(AutoSetupLanguageConfig.fromLocaleOrNull(it))
         }
-        listOf(Locale.GERMANY, Locale.FRANCE, Locale.US, Locale("es", "ES")).forEach {
+        listOf(Locale.GERMANY, Locale.FRANCE, Locale.US, Locale("es", "ES"), Locale("ru", "RU")).forEach {
             assertNotNull(AutoSetupLanguageConfig.fromLocaleOrNull(it))
         }
     }
 
     @Test
     fun fromLanguageTagOrNull_returnsNullForUnsupportedLanguageTags() {
-        listOf("ja-JP", "zh-CN", "ru-RU", "it-IT").forEach {
+        listOf("ja-JP", "zh-CN", "ko-KR", "it-IT").forEach {
             assertNull(AutoSetupLanguageConfig.fromLanguageTagOrNull(it))
         }
-        listOf("de-DE", "es-ES", "fr-FR", "en-US").forEach {
+        listOf("de-DE", "es-ES", "fr-FR", "en-US", "ru-RU").forEach {
             assertNotNull(AutoSetupLanguageConfig.fromLanguageTagOrNull(it))
         }
     }

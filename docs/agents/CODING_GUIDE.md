@@ -214,7 +214,7 @@ The coroutine is automatically cancelled when the key (`isActive`) changes to `f
 
 ### 9.2 String Resources
 
-- **All user-visible strings** live in `res/values/strings.xml`, translated in every supported locale (currently `values-de` and `values-zh-rTW`). Parity is build-enforced (§17).
+- **All user-visible strings** live in `res/values/strings.xml`, translated in every supported locale (currently `values-de`, `values-ru`, and `values-zh-rTW`). Parity is build-enforced (§17).
 - Composables: `stringResource(R.string.key)`.
 - Services / non-Compose code: `getString(R.string.key)` or `context.getString(...)`.
 - Format args: `stringResource(R.string.key, arg1, arg2)` — not string concatenation.

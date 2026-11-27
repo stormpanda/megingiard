@@ -35,8 +35,8 @@ Secondary-display (Display 4) companion screens in Megingiard (`IntegrationHomeS
 
 ### FR-H4: Localisation
 
-- All help text MUST be defined in `res/values/strings.xml` (English), `res/values-de/strings.xml` (German), and `res/values-zh-rTW/strings.xml` (Traditional Chinese).
-- All `help_*` string keys MUST be present in all three locale files.
+- All help text MUST be defined in `res/values/strings.xml` (English), `res/values-de/strings.xml` (German), `res/values-ru/strings.xml` (Russian), and `res/values-zh-rTW/strings.xml` (Traditional Chinese).
+- All `help_*` string keys MUST be present in all locale files.
 - No user-visible text may be hardcoded in Kotlin source files.
 
 ### FR-H5: Non-Interference
@@ -144,4 +144,5 @@ help_close_cd  — content description for the Close button
 | `ui/IntegrationHomeScreen.kt` | `CompanionHubHelpModal` content + icon wiring |
 | `res/values/strings.xml` | English help and onboarding strings (prefix `help_` / `welcome_` / `onboarding_`) |
 | `res/values-de/strings.xml` | German help and onboarding strings (prefix `help_` / `welcome_` / `onboarding_`) |
+| `res/values-ru/strings.xml` | Russian help and onboarding strings (prefix `help_` / `welcome_` / `onboarding_`) |
 | `res/values-zh-rTW/strings.xml` | Traditional Chinese help and onboarding strings (prefix `help_` / `welcome_` / `onboarding_`) |

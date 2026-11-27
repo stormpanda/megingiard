@@ -63,7 +63,7 @@ Group by module. Give **1–3 concise prose bullets per file** describing *what*
   - <2–4 concise operator steps + expected result>
 
 ## 6. Localization, Help & Documentation Sync
-- **Strings (`values`, `values-de`, `values-zh-rTW`):** <list the new/updated UI labels or descriptions to add across all 3 locales>
+- **Strings (`values`, `values-de`, `values-ru`, `values-zh-rTW`):** <list the new/updated UI labels or descriptions to add across all 4 locales>
 - **In-app Help (`HelpModal` / onboarding):** <file + help entry to add/update, or `n/a — no new settings option or gesture`>
 - **Documentation (`FEATURE.md` / `ARCHITECTURE.md`):** <files + sections to update>
 ````
