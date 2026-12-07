@@ -26,7 +26,7 @@
     <string name="gamefocus_no_apps_category">Android-приложения не найдены</string>
 
     <string name="steamgriddb_token_missing_title">Требуется API-токен</string>
-    <string name="steamgriddb_token_missing_message">Для загрузки обложек из SteamGridDB требуется API-токен. Создайте API-ключ в настройках аккаунта SteamGridDB и добавьте его в глобальных настройках Megingiard.</string>
+    <string name="steamgriddb_token_missing_message">Для загрузки обложек из SteamGridDB требуется API-токен. Создайте API-ключ в настройках аккаунта SteamGridDB и добавьте его в настройках Megingiard.</string>
     <string name="steamgriddb_error_dismiss">ОК</string>
     <string name="steamgriddb_cd_search">Поиск</string>
     <string name="steamgriddb_cd_cancel_edit">Отменить редактирование</string>
@@ -85,7 +85,7 @@
     <string name="gamefocus_option_remove_pair">Удалить привязанное приложение</string>
     <string name="gamefocus_dialog_pair_title">Привязать приложение к нижнему экрану</string>
     <string name="gamefocus_dialog_pair_subtitle">Выберите приложение для запуска на нижнем экране вместе с %1$s</string>
-    <string name="gamefocus_launch_dual">Двойной запуск</string>
+    <string name="gamefocus_launch_dual">Запуск на двух экранах</string>
     <string name="gamefocus_accessibility_service_description">Позволяет Game Focus отслеживать активные приложения на обоих экранах и восстанавливать их при нажатии кнопки «Назад».</string>
 
     <string name="gamefocus_edit_overlay_title">Изменить игру</string>

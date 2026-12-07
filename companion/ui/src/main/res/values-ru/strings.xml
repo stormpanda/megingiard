@@ -31,11 +31,11 @@
     <string name="theme_niflheim">Сумерки Нифльхейма</string>
     <string name="settings_overlay_position">Размещать панели быстрого меню внизу</string>
     <string name="settings_overlay_fade_out">Затухание элементов управления</string>
-    <string name="settings_overlay_fade_out_desc">Скрывать наложение панели быстрого меню через несколько секунд бездействия</string>
+    <string name="settings_overlay_fade_out_desc">Скрывать панель быстрого меню через несколько секунд бездействия</string>
     <string name="mirror_edge_blend_label">Смешивание краёв</string>
     <string name="mirror_edge_blend_strength_off">Выкл.</string>
 
-    <string name="settings_exclude_from_recents">Скрывать в недавних</string>
+    <string name="settings_exclude_from_recents">Скрывать из недавних</string>
     <string name="settings_exclude_from_recents_desc">Скрывать приложение из списка недавних при переключении</string>
     <string name="settings_accessibility_status">Служба доступности</string>
     <string name="settings_accessibility_setup">Настроить</string>
@@ -241,7 +241,7 @@
     <string name="app_launcher_picker_title">Выбрать приложение</string>
     <string name="app_launcher_picker_select_app">Выберите приложение</string>
     <string name="app_launcher_button_label_format">Открыть %1$s</string>
-    <string name="floating_bubble_cd">Плавающий пузырь Megingiard</string>
+    <string name="floating_bubble_cd">Плавающая кнопка Megingiard</string>
 
     <!-- MacroPad profile / layout strings -->
     <string name="settings_macropad_new_profile">Новый профиль</string>
@@ -450,37 +450,37 @@
     <string name="layout_settings_mask_image_crop_desc">Сведите пальцы для масштабирования и перетаскивайте изображение маски на нижнем экране.</string>
     <string name="layout_settings_mask_image_crop_disabled_stretch">Обрезка и позиционирование недоступны при растягивании.</string>
     <!-- Automatic Layout Switching & Visual Anchor -->
-    <string name="layout_settings_auto_switch_section_title">Визуальный опорный якорь</string>
-    <string name="layout_settings_auto_switch_title">Визуальный опорный якорь</string>
+    <string name="layout_settings_auto_switch_section_title">Визуальный якорь</string>
+    <string name="layout_settings_auto_switch_title">Визуальный якорь</string>
     <string name="layout_settings_auto_switch_enabled_desc">Визуальный якорь активен • Замораживает или размывает окна при отсутствии содержимого</string>
     <string name="layout_settings_auto_switch_disabled_desc">Замораживать или размывать окна либо переключать раскладки, когда нужное содержимое не отображается на экране</string>
-    <string name="layout_settings_visual_anchor_title">Визуальный опорный якорь</string>
+    <string name="layout_settings_visual_anchor_title">Визуальный якорь</string>
     <string name="layout_settings_visual_anchor_desc">Отслеживает опорную область на основном дисплее, чтобы замораживать или размывать окна, когда нужное содержимое не отображается в игре.</string>
-    <string name="layout_settings_visual_anchor_position_title">Разместить опорный якорь</string>
+    <string name="layout_settings_visual_anchor_position_title">Разместить визуальный якорь</string>
     <string name="layout_settings_visual_anchor_position_desc">Настройте опорную ограничивающую рамку на основном дисплее</string>
-    <string name="layout_settings_visual_anchor_calibrate_title">Калибровать опорный якорь</string>
+    <string name="layout_settings_visual_anchor_calibrate_title">Калибровать визуальный якорь</string>
     <string name="layout_settings_visual_anchor_calibrate_desc">Собрать образцы опорной области для определения стабильных якорных точек</string>
-    <string name="layout_settings_visual_anchor_recalibrate_title">Перекалибровать опорный якорь</string>
+    <string name="layout_settings_visual_anchor_recalibrate_title">Перекалибровать визуальный якорь</string>
     <string name="layout_settings_visual_anchor_recalibrate_desc">Обновить якорные точки по живому экрану игры</string>
     <string name="layout_settings_visual_anchor_status_calibrated">Калибровано (опорных точек: %1$d)</string>
     <string name="layout_settings_visual_anchor_match_threshold_title">Требуемая доля совпадений</string>
     <string name="layout_settings_visual_anchor_match_threshold_desc">Минимальная доля опорных точек, которые должны совпасть, чтобы якорь считался присутствующим</string>
     <string name="layout_settings_visual_anchor_stream_delay_desc">Буферизация кадров для устранения визуальных разрывов при исчезновении интерфейса</string>
     <string name="layout_settings_visual_anchor_freeze_title">Замораживать неактивные окна</string>
-    <string name="layout_settings_visual_anchor_freeze_desc">Удерживать последний корректный кадр при потере опорного якоря. Если выключено, окна продолжают показывать прямой эфир.</string>
+    <string name="layout_settings_visual_anchor_freeze_desc">Удерживать последний корректный кадр при потере визуального якоря. Если выключено, окна продолжают показывать прямой эфир.</string>
     <string name="layout_settings_visual_anchor_blur_title">Размывать неактивные окна</string>
-    <string name="layout_settings_visual_anchor_blur_desc">Применять размытие по типу матового стекла при потере опорного якоря.</string>
+    <string name="layout_settings_visual_anchor_blur_desc">Применять размытие по типу матового стекла при потере визуального якоря.</string>
     <string name="layout_settings_visual_anchor_remove_title">Удалить калибровку якоря</string>
-    <string name="layout_settings_visual_anchor_remove_desc">Удалить калиброванную опорную подпись и отключить визуальный якорь</string>
+    <string name="layout_settings_visual_anchor_remove_desc">Удалить калиброванную подпись якоря и отключить визуальный якорь</string>
 
     <string name="settings_profile_automation_header">Автоматизация</string>
     <string name="settings_profile_auto_layout_switching_title">Автоматическое переключение раскладок</string>
-    <string name="settings_profile_auto_layout_switching_desc">Автоматически переключаться на первую раскладку этого профиля, чей опорный якорь присутствует на экране</string>
-    <string name="automation_layout_anchors_section_title">Опорные якоря раскладок</string>
-    <string name="automation_no_anchors_warning">В этом профиле нет раскладок с калиброванным визуальным опорным якорем. Настройте якоря ниже, чтобы включить автоматическое переключение.</string>
-    <string name="automation_anchors_status_summary">Раскладок с калиброванным визуальным опорным якорем: %1$d из %2$d.</string>
+    <string name="settings_profile_auto_layout_switching_desc">Автоматически переключаться на первую раскладку этого профиля, чей визуальный якорь присутствует на экране</string>
+    <string name="automation_layout_anchors_section_title">Якоря раскладок</string>
+    <string name="automation_no_anchors_warning">В этом профиле нет раскладок с калиброванным визуальным якорем. Настройте якоря ниже, чтобы включить автоматическое переключение.</string>
+    <string name="automation_anchors_status_summary">Раскладок с калиброванным визуальным якорем: %1$d из %2$d.</string>
     <string name="automation_configure_anchors_title">Настроить якоря раскладок</string>
-    <string name="automation_configure_anchors_desc">Настройте опорные якоря, чтобы замораживать окна или переключать раскладки, когда нужное содержимое не отображается</string>
+    <string name="automation_configure_anchors_desc">Настройте визуальные якоря, чтобы замораживать окна или переключать раскладки, когда нужное содержимое не отображается</string>
     <string name="automation_anchor_present_badge">ПРИСУТСТВУЕТ</string>
     <string name="automation_anchor_lost_badge">ПОТЕРЯН</string>
     <string name="automation_anchor_active_badge">Активен</string>
@@ -564,8 +564,8 @@
     <string name="macropad_macro_step_edit">Изменить шаг</string>
     <string name="macropad_macro_step_type_keyboard">Клавиша клавиатуры</string>
     <string name="macropad_macro_step_type_gamepad">Кнопка геймпада</string>
-    <string name="macropad_macro_step_type_joystick">Джойстик</string>
-    <string name="macropad_macro_step_type_joystick_path">Траектория джойстика</string>
+    <string name="macropad_macro_step_type_joystick">Стик</string>
+    <string name="macropad_macro_step_type_joystick_path">Траектория стика</string>
     <string name="macropad_macro_step_type_dpad">D-Pad</string>
     <string name="macropad_macro_step_type_touch">Касание экрана</string>
     <string name="macropad_macro_step_type_touch_path">Жест касания</string>
@@ -739,7 +739,7 @@
     <string name="mirror_editor_arrange_cutouts_title">Изменить раскладку зеркалирования экрана</string>
     <string name="mirror_editor_arrange_cutouts_desc">Перемещайте, изменяйте размер и обрезайте области зеркалирования на холсте</string>
     <string name="settings_mirror_advanced_title">Дополнительные настройки</string>
-    <string name="settings_mirror_advanced_desc">Настройте окружающее затемнение, смешивание краёв и отслеживание касаний</string>
+    <string name="settings_mirror_advanced_desc">Настройте затемнение зеркала, смешивание краёв и отслеживание касаний</string>
     <string name="settings_mirror_cutouts_header">Окна</string>
     <string name="macropad_cutout_deleted_toast">Окно «%1$s» удалено</string>
     <string name="macropad_delete_cutout_title">Удалить окно</string>
@@ -779,7 +779,7 @@
     <string name="settings_cutout_translucency_desc">Восстанавливает полупрозрачные элементы, внутренние детали и эффекты прозрачности</string>
     <string name="settings_mirror_cutout_translucency_off">Выкл.</string>
     <string name="settings_cutout_features_section">Функции изоляции</string>
-    <string name="settings_cutout_cavity_healing_title">Заполнение полостей и шкал</string>
+    <string name="settings_cutout_cavity_healing_title">Заполнение пустот и шкал</string>
     <string name="settings_cutout_cavity_healing_desc">Заполняет разрывы на границах, чтобы внутренние мини-карты, шкалы здоровья и меняющиеся числа оставались сплошными.</string>
     <string name="settings_cutout_render_static_title">Отрисовывать как статичный элемент интерфейса</string>
     <string name="settings_cutout_render_static_desc">Показывает изолированный интерфейс как чистую статичную графику, устраняя просвечивание движущегося фона и шум сжатия видео.</string>
@@ -792,7 +792,7 @@
     <string name="settings_mirror_auto_tuning_secondary_prompt">Сбор кадров… Завершите или отмените на дополнительном экране.</string>
     <string name="settings_mirror_auto_tune_success">HUD / интерфейс изолирован: %s</string>
     <string name="mirror_calibration_title">Калибровка HUD / интерфейса</string>
-    <string name="mirror_anchor_calibration_title">Калибровка опорного якоря</string>
+    <string name="mirror_anchor_calibration_title">Калибровка визуального якоря</string>
     <string name="mirror_calibration_instruction">Верхний экран не перекрыт. Двигайте персонажа или вращайте камеру в игре, чтобы алгоритм мог изолировать элементы HUD и интерфейса от движущегося фона.</string>
     <string name="mirror_anchor_calibration_instruction">Верхний экран не перекрыт. Двигайте персонажа или вращайте камеру в игре. Динамичные объекты станут прозрачными в предпросмотре. Нажмите «Готово», когда останутся только неподвижные опорные элементы.</string>
     <string name="mirror_calibration_instruction_preview">Верхний экран не перекрыт. Двигайте персонажа или вращайте камеру в игре. Динамичные объекты станут прозрачными в предпросмотре. Нажмите «Готово», когда нужное содержимое чётко изолируется.</string>
@@ -812,7 +812,7 @@
     <string name="mirror_calibration_reset">Сбросить калибровку</string>
     <string name="mirror_calibration_paused_badge">ПАУЗА</string>
     <string name="mirror_calibration_paused_instruction">Калибровка приостановлена. Измените игровую сцену, вернитесь к виду с якорем и нажмите «Продолжить».</string>
-    <string name="mirror_anchor_calibrate_prompt_title">Калибровать опорный якорь?</string>
+    <string name="mirror_anchor_calibrate_prompt_title">Калибровать визуальный якорь?</string>
     <string name="mirror_anchor_calibrate_prompt_message">Откалибровать подпись якоря сейчас с помощью живого видео на дополнительном экране.</string>
     <string name="mirror_anchor_calibrate_prompt_confirm">Калибровать сейчас</string>
     <string name="mirror_anchor_calibrate_prompt_confirm_desc">Немедленно начать калибровку присутствия якоря</string>
@@ -820,9 +820,9 @@
     <string name="mirror_anchor_calibrate_prompt_dismiss_desc">Сохранить позицию и вернуться к настройкам раскладки</string>
     <string name="mirror_anchor_positioning_title">Позиционирование якоря</string>
     <string name="mirror_anchor_positioning_instruction">Перемещайте и изменяйте размер ограничивающей рамки на верхнем экране. В предпросмотре изолированный якорь отображается в реальном времени.</string>
-    <string name="layout_settings_visual_anchor_test_title">Проверить опорный якорь</string>
+    <string name="layout_settings_visual_anchor_test_title">Проверить визуальный якорь</string>
     <string name="layout_settings_visual_anchor_test_desc">Проверять обнаружение якоря в реальном времени во время игры на верхнем экране</string>
-    <string name="mirror_anchor_test_title">Проверка опорного якоря</string>
+    <string name="mirror_anchor_test_title">Проверка визуального якоря</string>
     <string name="mirror_anchor_test_target_label">Целевая подпись</string>
     <string name="mirror_anchor_test_current_label">Текущий экран</string>
     <string name="mirror_anchor_test_active">АКТИВЕН</string>
@@ -861,7 +861,7 @@
     <string name="help_settings_export_profile_desc">Экспортирует один профиль для передачи через другое приложение или сохранения в файл .mgrd, не раскрывая всю конфигурацию приложения.</string>
     <string name="help_settings_import_profile_desc">Импортирует профиль, которым поделился другой пользователь, из файла .mgrd и добавляет его к существующим профилям, не перезаписывая глобальные настройки.</string>
     <string name="help_settings_add_to_obtainium_desc">Открывает Obtainium (если установлен) с заранее заполненной ссылкой на репозиторий Megingiard. Если Obtainium не установлен, открывает страницу релизов Obtainium на GitHub в браузере.</string>
-    <string name="help_settings_privd_desc">Устанавливает фоновое системное подключение (через встроенный аппаратный root-мост или отладку по Wi-Fi) для доступа к системным устройствам ввода, недоступным обычным приложениям. Это включает:\n\n• Объединение геймпадов: объединяет виртуальный и физический геймпады, чтобы игры видели только один контроллер (улучшает совместимость).\n• Запись с физического геймпада: запись ввода макросов с физического контроллера.\n• Прямое зеркалирование экрана: запуск зеркалирования без запроса разрешения на захват экрана при каждом запуске.\n• Скриншоты: сохранение скриншотов основного экрана прямо из наложения быстрого меню без активного зеркалирования.</string>
+    <string name="help_settings_privd_desc">Устанавливает фоновое системное подключение (через встроенный аппаратный root-мост или отладку по Wi-Fi) для доступа к системным устройствам ввода, недоступным обычным приложениям. Это включает:\n\n• Объединение геймпадов: объединяет виртуальный и физический геймпады, чтобы игры видели только один контроллер (улучшает совместимость).\n• Запись с физического геймпада: запись ввода макросов с физического контроллера.\n• Прямое зеркалирование экрана: запуск зеркалирования без запроса разрешения на захват экрана при каждом запуске.\n• Скриншоты: сохранение скриншотов основного экрана прямо из панели быстрого меню без активного зеркалирования.</string>
     <string name="help_settings_deadzone_desc">Гарантирует, что запись аналогового стика не захватывает дрейф или шум. Для лучшей точности установите те же проценты, что и в мёртвой зоне в системных настройках консоли.</string>
     <string name="help_settings_log_level_desc">Для обычной игры оставьте Warn или Info. Устанавливайте Debug или Verbose только при воспроизведении проблемы, чтобы собрать подробные журналы для отчёта об ошибке.</string>
     <string name="help_settings_save_log_desc">Экспортирует последние системные журналы. Создайте отчёт сразу после возникновения ошибки или сбоя, чтобы приложить его к задаче на GitHub или отчёту разработчику.</string>
@@ -886,19 +886,19 @@
     <string name="help_quickmenu_profiles_desc">Коснитесь чипа, чтобы мгновенно переключиться на другой игровой профиль (автопереключение отключается). Активный профиль подсвечен. Профили и их раскладки создаются и управляются на экране «Изменить профиль/раскладку».</string>
     <string name="help_quickmenu_layouts_desc">Коснитесь чипа, чтобы переключиться на другую раскладку текущего профиля (автопереключение отключается). Здесь показаны только раскладки, включённые в редакторе.</string>
     <string name="help_quickmenu_auto_switch_label">Автопереключение</string>
-    <string name="help_quickmenu_auto_switch_desc">Включает и выключает динамическое автосопоставление. Когда включено, профили, раскладки и представления компаньона переключаются автоматически в зависимости от активной игры, эмулятора и якорей на экране. Когда выключено, автоматическое переключение приостанавливается.</string>
-    <string name="help_quickmenu_view_switch_label">Переключиться в хаб / игровой профиль</string>
-    <string name="help_quickmenu_view_switch_desc">Вручную переключает между панелью «Хаб компаньона» и раскладкой активного игрового профиля (автопереключение отключается).</string>
+    <string name="help_quickmenu_auto_switch_desc">Включает и выключает динамическое автосопоставление. Когда включено, профили, раскладки и экраны компаньона переключаются автоматически в зависимости от активной игры, эмулятора и якорей на экране. Когда выключено, автоматическое переключение приостанавливается.</string>
+    <string name="help_quickmenu_view_switch_label">Переключиться в центр / игровой профиль</string>
+    <string name="help_quickmenu_view_switch_desc">Вручную переключает между экраном «Центр управления» и раскладкой активного игрового профиля (автопереключение отключается).</string>
     <string name="help_quickmenu_edit_desc">Открывает экран «Изменить профиль/раскладку», где можно добавлять, перемещать и настраивать кнопки, управлять профилями и раскладками, создавать и редактировать макросы.</string>
-    <string name="help_quickmenu_settings_desc">Открывает экран глобальных настроек для конфигурации всего приложения: тема, акцентный цвет, автозапуск зеркалирования и настройка системной службы Megingiard.</string>
+    <string name="help_quickmenu_settings_desc">Открывает экран настроек для конфигурации всего приложения: тема, акцентный цвет, автозапуск зеркалирования и настройка системной службы Megingiard.</string>
     <string name="help_quickmenu_shut_off_label">Выключить приложение</string>
     <string name="help_quickmenu_shut_off_desc">Корректно закрывает Megingiard, останавливая зеркалирование экрана и фоновые службы.</string>
     <string name="help_quickmenu_help_label">Справка (этот экран)</string>
     <string name="help_quickmenu_help_desc">Открывает эту справку с описанием каждого элемента управления быстрого меню.</string>
 
     <!-- Companion Hub help -->
-    <string name="help_companion_hub_title">Хаб компаньона — справка</string>
-    <string name="help_companion_hub_intro">Экран «Хаб компаньона» — центральная панель на дополнительном дисплее для управления макросами активной игры, состояния игры и быстрого доступа к инструментам компаньона.</string>
+    <string name="help_companion_hub_title">Центр управления — справка</string>
+    <string name="help_companion_hub_intro">Экран «Центр управления» — центральная панель на дополнительном дисплее для управления макросами активной игры, состояния игры и быстрого доступа к инструментам компаньона.</string>
     <string name="help_companion_hub_sec_hero">Активная игра и профиль управления</string>
     <string name="help_companion_hub_hero_show_desc">Открывает сенсорную раскладку MacroPad для активной игры во весь экран на нижнем дисплее.</string>
     <string name="help_companion_hub_hero_edit_desc">Запускает редактор профилей и раскладок для настройки позиций кнопок, оформления и назначения макросов.</string>
@@ -927,13 +927,13 @@
     <string name="settings_start_welcome_tour">Запустить приветственный тур / быструю настройку</string>
     <string name="settings_start_welcome_tour_desc">Повторно запустить пошаговое обучение и тур по жестам от края</string>
     <string name="onboarding_theme_title">Выберите свой стиль</string>
-    <string name="onboarding_theme_desc">Выберите визуальную тему для Megingiard. Её можно изменить в любой момент в глобальных настройках.</string>
+    <string name="onboarding_theme_desc">Выберите визуальную тему для Megingiard. Её можно изменить в любой момент в настройках.</string>
     <string name="onboarding_theme_prev">Предыдущая тема</string>
     <string name="onboarding_theme_next">Следующая тема</string>
     <string name="onboarding_accessibility_title">Служба доступности</string>
     <string name="onboarding_accessibility_desc">Служба доступности обязательна для Megingiard. Она нужна для основных функций: автоматического переключения профилей макросов при запуске игр и настройки системной службы Megingiard, а также будущих функций.</string>
     <string name="onboarding_privd_title">Системная служба Megingiard (рекомендуется!)</string>
-    <string name="onboarding_privd_desc">Обеспечивает прямую инъекцию касаний с низкой задержкой, точность трекпойнта и запись с физического геймпада без подключения к ПК. Для настройки в один шаг используйте автонастройку.</string>
+    <string name="onboarding_privd_desc">Обеспечивает прямую передачу касаний с низкой задержкой, точность трекпойнта и запись с физического геймпада без подключения к ПК. Для настройки в один шаг используйте автонастройку.</string>
     <string name="onboarding_privd_auto_setup">Запустить автонастройку</string>
     <string name="privd_reconnect_title">Переподключить системную службу Megingiard</string>
     <string name="privd_reconnect_desc">Системная служба Megingiard была отключена, например из-за перезагрузки устройства или отключения отладки по Wi-Fi.</string>
@@ -949,7 +949,7 @@
     <string name="onboarding_privd_unsupported_lang_warning">Текущий язык системы (%1$s) пока не поддерживается автонастройкой. Запросите поддержку вашего языка!</string>
     <string name="onboarding_privd_manual_title">Настроить системную службу вручную</string>
     <string name="onboarding_privd_manual_step_1">1. Пропустите этот шаг сейчас, перейдя к следующему.</string>
-    <string name="onboarding_privd_manual_step_2">2. Откройте «Глобальные настройки» → «Системная служба Megingiard».</string>
+    <string name="onboarding_privd_manual_step_2">2. Откройте «Настройки» → «Системная служба Megingiard».</string>
     <string name="onboarding_privd_manual_step_3">3. Следуйте инструкциям по ручному сопряжению, чтобы активировать системную службу.</string>
     <string name="onboarding_privd_root_bridge_title">Системная служба Megingiard (обнаружен аппаратный мост)</string>
     <string name="onboarding_privd_root_bridge_desc">Встроенный аппаратный root-мост готов. Активируйте системную службу для объединения геймпадов в один контроллер и прямого зеркалирования дисплея.</string>
@@ -960,7 +960,7 @@
     <string name="onboarding_accessibility_activate_btn">Включить службу</string>
     <string name="onboarding_accessibility_activating">Активация службы…</string>
     <string name="onboarding_finished_title">Всё готово! Готовы к настройке?</string>
-    <string name="onboarding_finished_desc">Вы завершили приветственный тур. Его можно повторить в любой момент в «Глобальных настройках» → «Общие».</string>
+    <string name="onboarding_finished_desc">Вы завершили приветственный тур. Его можно повторить в любой момент в «Настройках» → «Общие».</string>
     <string name="onboarding_btn_next">Далее</string>
     <string name="onboarding_btn_back">Назад</string>
     <string name="onboarding_btn_finish">Да, я хочу это сделать!</string>
@@ -988,11 +988,11 @@
     <string name="layout_settings_bg_image_scrape">Загрузить с SteamGridDB</string>
     <string name="layout_settings_bg_image_browse_local">Выбрать локальные изображения</string>
     <string name="steamgriddb_token_missing_title">Требуется API-токен</string>
-    <string name="steamgriddb_token_missing_message">Для загрузки обложек из SteamGridDB требуется API-токен. Создайте API-ключ в настройках аккаунта SteamGridDB и добавьте его в глобальных настройках Megingiard.</string>
+    <string name="steamgriddb_token_missing_message">Для загрузки обложек из SteamGridDB требуется API-токен. Создайте API-ключ в настройках аккаунта SteamGridDB и добавьте его в настройках Megingiard.</string>
     <string name="steamgriddb_scrape_search_title">Поиск игры</string>
     <string name="steamgriddb_scrape_search_desc">Искать постеры, баннеры и логотипы в SteamGridDB</string>
     <string name="steamgriddb_scrape_type_title">Категория материала</string>
-    <string name="steamgriddb_scrape_type_desc">Переключение между постерами-сетками, баннерами, логотипами и иконками</string>
+    <string name="steamgriddb_scrape_type_desc">Переключение между обложками, баннерами, логотипами и иконками</string>
     <string name="steamgriddb_scrape_game_title">Найденная игра</string>
     <string name="steamgriddb_scrape_game_desc">Перебирать подходящие названия игр</string>
     <string name="steamgriddb_scrape_apply_title">Применить обложку</string>
@@ -1080,7 +1080,7 @@
 
     <!-- Megingiard Integration API / Home Screen -->
     <string name="integration_home_active_profile">Активный профиль управления</string>
-    <string name="integration_home_hovered_game">Игра/приложение под курсором</string>
+    <string name="integration_home_hovered_game">Выбранная игра/приложение</string>
     <string name="integration_home_no_profile_active">Нет активного профиля</string>
     <string name="integration_home_linked_profile">Связанный профиль</string>
     <string name="integration_home_edit_layout">Изменить</string>
@@ -1095,7 +1095,7 @@
     <string name="integration_home_relink_dialog_cancel">Отмена</string>
     <string name="integration_home_new_profile">Новый профиль</string>
     <string name="integration_home_default_layout">По умолчанию</string>
-    <string name="integration_home_hero_idle_title">Хаб компаньона Megingiard</string>
+    <string name="integration_home_hero_idle_title">Центр управления Megingiard</string>
     <string name="integration_home_hero_idle_subtitle">Выберите игру на верхнем экране или запустите инструменты компаньона ниже.</string>
     <string name="integration_home_launch_controls">Показать</string>
     <string name="integration_home_macropad_desc">Геймпад и макросы</string>
@@ -1106,7 +1106,7 @@
     <string name="integration_home_tool_keyboard">Клавиатура</string>
     <string name="integration_home_tool_settings">Настройки</string>
     <string name="integration_home_settings_desc">Приложение и система</string>
-    <string name="quick_menu_show_dashboard">Хаб</string>
+    <string name="quick_menu_show_dashboard">Центр</string>
     <string name="quick_menu_show_macropad">Игровой профиль</string>
     <string name="quick_menu_auto_mode">Автопереключение</string>
     <string name="toast_auto_switch_off">Автопереключение: выкл.</string>
@@ -1432,8 +1432,8 @@
     <string name="macropad_switch_profile_target_desc">Выберите профиль для активации</string>
     <string name="macropad_switch_profile_not_found_toast">Целевой профиль больше не существует</string>
     <string name="macropad_button_missing_target_badge">Цель отсутствует</string>
-    <string name="macropad_action_switch_to_hub">Переключиться в хаб</string>
-    <string name="macropad_action_switch_to_hub_desc">Открыть хаб компаньона на нижнем экране</string>
+    <string name="macropad_action_switch_to_hub">Переключиться в центр</string>
+    <string name="macropad_action_switch_to_hub_desc">Открыть центр управления на нижнем экране</string>
     <string name="macropad_action_stop_all_macros">Остановить все макросы</string>
     <string name="macropad_action_stop_all_macros_desc">Отменить все выполняющиеся макросы и отпустить удерживаемые виртуальные клавиши</string>
     <string name="macropad_action_group_touch">Касание</string>
