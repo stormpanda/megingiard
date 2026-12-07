@@ -363,8 +363,8 @@
     <string name="privd_error_version_mismatch">Версия системной службы не совпадает. Нажмите «Автонастройка» или «Подключиться», чтобы обновить службу.</string>
     <string name="settings_jump_general">Общие</string>
     <string name="settings_jump_appearance">Внешний вид</string>
-    <string name="settings_jump_config">Обмен и резервное копирование</string>
-    <string name="settings_jump_scraping">Загрузка обложек</string>
+    <string name="settings_jump_config">Обмен и копии</string>
+    <string name="settings_jump_scraping">Обложки</string>
     <string name="settings_jump_updates">Обновления</string>
     <string name="settings_jump_input">Ввод</string>
     <string name="settings_jump_diagnostics">Диагностика</string>
@@ -644,9 +644,9 @@
     <!-- Quick Menu -->
     <string name="quick_menu_profile_label">Профиль</string>
     <string name="quick_menu_layout_label">Раскладка</string>
-    <string name="quick_menu_edit_layout">Изменить профиль/раскладку</string>
-    <string name="quick_menu_screen_mirroring">Зеркалирование экрана</string>
-    <string name="quick_menu_global_settings">Глобальные настройки</string>
+    <string name="quick_menu_edit_layout">Изменить</string>
+    <string name="quick_menu_screen_mirroring">Зеркало</string>
+    <string name="quick_menu_global_settings">Настройки</string>
     <string name="quick_menu_shut_off_cd">Выключить Megingiard</string>
     <string name="shut_off_dialog_title">Выключение Megingiard</string>
     <string name="shut_off_dialog_body">Вы уверены, что хотите закрыть Megingiard?</string>
@@ -855,7 +855,7 @@
 
     <!-- Global Settings card descriptions -->
     <string name="help_settings_overlay_position_desc">Рекомендуется, если хват рук естественно находится у нижней части устройства: так быстрее открывать быстрое меню свайпом, не сдвигая большие пальцы.</string>
-    <string name="help_settings_language_desc">Меняет язык всех меню приложения, наложений и обучающих материалов. Выберите English, Deutsch, Русский или 繁體中文 в зависимости от предпочтений.</string>
+    <string name="help_settings_language_desc">Меняет язык меню, наложений и обучения. Доступны English, Deutsch, Русский и 繁體中文.</string>
     <string name="help_settings_theme_desc">Выберите одну из %1$d визуальных тем, включая %2$s.</string>
     <string name="help_settings_export_desc">Создаёт полную резервную копию пользовательских профилей и конфигураций. Рекомендуется перед обновлением приложения или сбросом настроек.</string>
     <string name="help_settings_export_profile_desc">Экспортирует один профиль для передачи через другое приложение или сохранения в файл .mgrd, не раскрывая всю конфигурацию приложения.</string>
@@ -957,7 +957,7 @@
     <string name="onboarding_privd_retry_btn">Повторить активацию</string>
     <string name="onboarding_privd_activating">Подключение к системной службе…</string>
     <string name="onboarding_privd_daemon_row_label">Системная служба Megingiard</string>
-    <string name="onboarding_accessibility_activate_btn">Активировать службу доступности</string>
+    <string name="onboarding_accessibility_activate_btn">Включить службу</string>
     <string name="onboarding_accessibility_activating">Активация службы…</string>
     <string name="onboarding_finished_title">Всё готово! Готовы к настройке?</string>
     <string name="onboarding_finished_desc">Вы завершили приветственный тур. Его можно повторить в любой момент в «Глобальных настройках» → «Общие».</string>
@@ -1104,10 +1104,10 @@
     <string name="integration_home_tool_macropad">Активный профиль</string>
     <string name="integration_home_tool_touchpad">Тачпад</string>
     <string name="integration_home_tool_keyboard">Клавиатура</string>
-    <string name="integration_home_tool_settings">Глобальные настройки</string>
-    <string name="integration_home_settings_desc">Настройки приложения</string>
-    <string name="quick_menu_show_dashboard">Переключиться в хаб</string>
-    <string name="quick_menu_show_macropad">Переключиться на игровой профиль</string>
+    <string name="integration_home_tool_settings">Настройки</string>
+    <string name="integration_home_settings_desc">Приложение и система</string>
+    <string name="quick_menu_show_dashboard">Хаб</string>
+    <string name="quick_menu_show_macropad">Игровой профиль</string>
     <string name="quick_menu_auto_mode">Автопереключение</string>
     <string name="toast_auto_switch_off">Автопереключение: выкл.</string>
     <string name="toast_anchor_conflict_two">Конфликт якорей: «%1$s» и «%2$s» совпадают</string>
@@ -1414,7 +1414,7 @@
     <string name="macropad_editor_color_wheel_undo_desc">Вернуть исходный цвет (%1$s)</string>
     <string name="macropad_editor_color_wheel_undo_desc_no_changes">Цвет не изменялся</string>
     <!-- Quick Actions -->
-    <string name="quick_actions_title">Быстрые действия</string>
+    <string name="quick_actions_title">Действия</string>
     <string name="quick_action_edit_buttons">Расположить кнопки</string>
     <string name="quick_action_edit_buttons_desc">Перемещать, изменять размер и позицию кнопок MacroPad визуально</string>
     <string name="macropad_action_switch_to_layout">Переключиться на раскладку</string>

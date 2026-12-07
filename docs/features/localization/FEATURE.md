@@ -98,6 +98,9 @@ Russian labels were taken from AOSP `SettingsLib` and `Settings` Russian resourc
 5. Add the matching `AutoSetupLanguageConfig` plus unit tests, then run the Auto Setup
    permutations from `CONTRIBUTING.md` on a dual-screen device.
 6. Update the locale lists in `AGENTS.md`, `docs/agents/CODING_GUIDE.md`, and this file.
+7. Check navigation labels on a dual-screen device. The Settings sidebar, Quick Menu buttons, Hub
+   tool tiles, and MacroPad editor sidebar truncate long labels; shorten them in the locale instead
+   of relying on ellipsis.
 
 ### Source Files
 
