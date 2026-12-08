@@ -41,6 +41,7 @@
 | `docs/features/help/FEATURE.md` | In-App Help (HelpModal infrastructure & content) |
 | `docs/features/integration-api/FEATURE.md` | Integration API (clients, state sharing, profile query) |
 | `docs/features/keyboard/FEATURE.md` | Virtual Keyboard |
+| `docs/features/localization/FEATURE.md` | Localization (UI locales, language switching, Auto Setup keywords) |
 | `docs/features/log-report/FEATURE.md` | Log Report Export |
 | `docs/features/macropad/FEATURE.md` | MacroPad (profiles, layouts, macros) — split, see its doc map |
 | `docs/features/mirror/FEATURE.md` | Screen Mirror — split, see its doc map |
@@ -201,7 +202,7 @@ Applies to **every** change affecting behaviour, interface, or architecture (fea
 ## 9 Jetpack Compose Rules — details: [CODING_GUIDE §9](docs/agents/CODING_GUIDE.md#9-jetpack-compose-rules)
 
 - **9.1** Never key a `LaunchedEffect` on fast-changing state; use `LaunchedEffect(Unit) { snapshotFlow { … }.collectLatest { … } }`. `snapshotFlow` comes from `androidx.compose.runtime`. For non-Flow imperative state, poll with `while (true) { …; delay(POLL_MS) }` inside a keyed `LaunchedEffect`.
-- **9.2** All user-visible strings in `strings.xml`, translated in every locale (`values-de`, `values-zh-rTW`; build-enforced). Use `stringResource(R.string.x, args)` — never concatenation.
+- **9.2** All user-visible strings in `strings.xml`, translated in every locale (`values-de`, `values-ru`, `values-zh-rTW`; build-enforced). Use `stringResource(R.string.x, args)` — never concatenation.
 - **9.3** Every `Icon` / `Image` has a string-resource `contentDescription`, or `null` if decorative.
 - **9.4** Reusable Composables live in `ui/`; never duplicate overlay code — use `AppStateManager.overlayVisible` / `triggerOverlay()`.
 - **9.5** `.collectAsState()` inside Composables only; `.collect {}` only in Services / Presentations / coroutine scopes.

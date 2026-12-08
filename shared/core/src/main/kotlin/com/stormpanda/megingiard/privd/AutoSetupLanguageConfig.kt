@@ -149,6 +149,38 @@ data class AutoSetupLanguageConfig(
 
         val ENGLISH = ENGLISH_US
 
+        /**
+         * Russian labels follow AOSP `SettingsLib` Russian translations
+         * (`development_settings_title`, `enable_adb`, `enable_adb_wireless`,
+         * `adb_pair_method_code_title`) and both known developer-options titles.
+         */
+        val RUSSIAN_RU =
+            AutoSetupLanguageConfig(
+                localeTag = "ru-RU",
+                languageCode = "ru",
+                buildNumberQueryAndKeyword = "Номер сборки",
+                wirelessDebuggingQueryAndKeyword = "Отладка по Wi-Fi",
+                usbDebuggingQueryAndKeyword = "Отладка по USB",
+                pairDeviceKeywords =
+                    listOf(
+                        "подключить устройство с помощью кода подключения",
+                        "подключить устройство с помощью кода",
+                        "код подключения",
+                    ),
+                developerOptionsKeywords =
+                    listOf(
+                        "для разработчиков",
+                        "параметры разработчика",
+                    ),
+                allowButtonKeywords =
+                    listOf(
+                        "разрешить",
+                        "ок",
+                    ),
+            )
+
+        val RUSSIAN = RUSSIAN_RU
+
         val CHINESE_TW =
             AutoSetupLanguageConfig(
                 localeTag = "zh-TW",
@@ -194,6 +226,7 @@ data class AutoSetupLanguageConfig(
                 ENGLISH_GB,
                 ENGLISH_CA,
                 ENGLISH_AU,
+                RUSSIAN_RU,
                 CHINESE_TW,
                 CHINESE_HK,
                 CHINESE_MO,
@@ -237,6 +270,10 @@ data class AutoSetupLanguageConfig(
                     ENGLISH_US
                 }
 
+                "ru" -> {
+                    RUSSIAN_RU
+                }
+
                 "zh" -> {
                     traditionalChineseOrNull(
                         listOf(locale.country.lowercase(), locale.script.lowercase()),
@@ -272,6 +309,7 @@ data class AutoSetupLanguageConfig(
                 "es" -> SPANISH_ES
                 "fr" -> FRENCH_FR
                 "en" -> ENGLISH_US
+                "ru" -> RUSSIAN_RU
                 "zh" -> traditionalChineseOrNull(subtags)
                 else -> null
             }

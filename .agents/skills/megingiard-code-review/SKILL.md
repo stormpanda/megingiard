@@ -50,7 +50,7 @@ git log main..HEAD --oneline
 git diff main..HEAD --stat
 ```
 
-Identify all modified/created Kotlin files, C sources, resources (`strings.xml`, `values-de/strings.xml`), unit tests, and documentation files (`docs/features/*/FEATURE.md`). Compile the definitive list of changed files.
+Identify all modified/created Kotlin files, C sources, resources (`strings.xml`, `values-de/strings.xml`, `values-ru/strings.xml`), unit tests, and documentation files (`docs/features/*/FEATURE.md`). Compile the definitive list of changed files.
 
 For large change sets, export per-file diffs to `<artifact-dir>/scratch/diff_*.txt` (`git --no-pager diff -- <paths> > <file>`) and read them with `view_file` — terminal output is truncated.
 
@@ -93,7 +93,7 @@ Inspect all Compose code (`:companion:ui`, `:gamefocus:ui`, `:shared:ui`) agains
   - *Main Thread Blockers:* Ensure click/callback handlers never trigger synchronous file operations (e.g. `file.writeText()`, `file.delete()`) directly on the main UI thread. All disk I/O must be offloaded to `Dispatchers.IO`.
 - **`LaunchedEffect` Keys**: Ensure animation values or rapidly-updating states are never used as `LaunchedEffect` keys. Use `snapshotFlow { ... }.collectLatest { }` inside a `LaunchedEffect(Unit)` instead.
 - **Bitmap & Graphics Lifecycle (§7.3)**: Verify `ScreenCaptureManager` bitmap recycling contracts. Ensure hardware buffers (`HardwareBuffer`, `PixelCopy`) are safely closed in `try ... finally` or `.use {}` blocks.
-- **Accessibility & Localization**: Ensure all `Icon` instances have explicit `contentDescription` (string resource or `null`). All visible UI strings must exist in both `strings.xml` and `values-de/strings.xml`.
+- **Accessibility & Localization**: Ensure all `Icon` instances have explicit `contentDescription` (string resource or `null`). All visible UI strings must exist in `strings.xml`, `values-de/strings.xml`, `values-ru/strings.xml`, and `values-zh-rTW/strings.xml`.
 
 ---
 

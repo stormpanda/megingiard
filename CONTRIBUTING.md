@@ -75,7 +75,7 @@ Megingiard is split into modular layers:
 We welcome translation contributions to make Megingiard accessible to more users worldwide! When submitting new or updated translations, please adhere to the following requirements:
 
 ### 1. Multi-Module Translation Scope
-* You can provide translations for both `:companion:ui` (`companion/ui/src/main/res/values-<lang>/strings.xml`) and `:gamefocus` (`gamefocus/ui/src/main/res/values-<lang>/strings.xml`) in a single Pull Request. Maintainers develop and coordinate features across both modules simultaneously.
+* You can provide translations for `:companion:ui` (`companion/ui/src/main/res/values-<lang>/strings.xml`), `:shared:ui` (`shared/ui/src/main/res/values-<lang>/strings.xml`), and `:gamefocus` (`gamefocus/ui/src/main/res/values-<lang>/strings.xml`) in a single Pull Request. Maintainers develop and coordinate features across all modules simultaneously.
 
 ### 2. Mandatory Privileged Auto Setup Support
 * **Strict Requirement:** Any language offered as an app translation **must** also support **Privileged Auto Setup**. (Auto Setup is permitted and welcomed to support *more* system languages than Megingiard offers UI translations for, but any language with UI translations must support Auto Setup).

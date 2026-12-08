@@ -113,7 +113,7 @@ Explore each relevant domain sequentially:
    - Missing permissions or daemon unavailable (Privileged Mode)
    - Null, empty, or error states in UI
 5. **Help & Localization:**
-   - Strings required for `strings.xml`, `values-de/strings.xml`, and `values-zh-rTW/strings.xml`
+   - Strings required for `strings.xml`, `values-de/strings.xml`, `values-ru/strings.xml`, and `values-zh-rTW/strings.xml`
    - In-app `HelpModal` and onboarding walkthrough entries (every visible setting must have a help entry)
 6. **Persistence compatibility & testing:**
    - Must existing saved data / `.mgrd` backups still load? Default values for new fields?
@@ -199,7 +199,7 @@ Synchronize documentation and in-app help per §6 of the plan:
 1. Open the relevant `docs/features/<feature>/FEATURE.md` (and split part files)
 2. Update Functional Requirements and Technical Implementation sections
 3. If the architecture is affected: review `docs/ARCHITECTURE.md`
-4. **Update in-app help/tutorials**: if the change modifies user interaction (buttons, view modes, settings, gestures), update the corresponding `HelpModal` files, onboarding/welcome popups, and localized strings (`strings.xml`, `values-de/strings.xml`, `values-zh-rTW/strings.xml`).
+4. **Update in-app help/tutorials**: if the change modifies user interaction (buttons, view modes, settings, gestures), update the corresponding `HelpModal` files, onboarding/welcome popups, and localized strings (`strings.xml`, `values-de/strings.xml`, `values-ru/strings.xml`, `values-zh-rTW/strings.xml`).
 
 **Brand-new feature:**
 
@@ -215,7 +215,7 @@ Synchronize documentation and in-app help per §6 of the plan:
 1. Run `./scripts/verify.sh` (sandbox bypass). It runs the architecture rule verifier (imports, logging, `MutableStateFlow` visibility, design tokens, translations, …) and all unit tests. Fix every reported finding — never raise a baseline count.
 2. Walk through the full **Done checklist in `AGENTS.md` §3.5** (do not rely on a partial copy). Feature-specific emphasis:
    - `FEATURE.md` created / updated and added to the `AGENTS.md` §2 table if new
-   - In-app help (`HelpModal`), onboarding, and strings in every locale (`values`, `values-de`, `values-zh-rTW`) updated
+   - In-app help (`HelpModal`), onboarding, and strings in every locale (`values`, `values-de`, `values-ru`, `values-zh-rTW`) updated
    - Every item of plan §5 (edge cases & unit test scenarios) is implemented
    - New pure logic covered by unit tests
 

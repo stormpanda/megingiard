@@ -55,7 +55,7 @@ private const val INTERNAL_BACKUPS_TMP_SUFFIX = ".tmp"
 private const val MAX_INTERNAL_BACKUPS = 5
 
 /** Per-app language preference. [SYSTEM] follows the device locale. */
-enum class AppLanguage { SYSTEM, EN, DE, ZH_TW }
+enum class AppLanguage { SYSTEM, EN, DE, RU, ZH_TW }
 
 private val Context.settingsDataStore: DataStore<Preferences> by preferencesDataStore(
     name = SETTINGS_DATASTORE_NAME,

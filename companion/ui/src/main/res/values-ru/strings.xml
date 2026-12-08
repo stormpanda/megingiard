@@ -1,0 +1,1470 @@
+<resources>
+    <string name="app_name">Megingiard</string>
+    <string name="focus_launcher_no_apps">Приложения не найдены</string>
+    <string name="wrong_screen_message">Megingiard должен работать на нижнем экране.\nПереместите приложение, чтобы продолжить.</string>
+    <string name="cd_wrong_screen_arrow">Стрелка, указывающая на нижний экран</string>
+    <string name="cd_stop_mirroring">Остановить зеркалирование</string>
+    <string name="cd_start_mirroring">Начать зеркалирование</string>
+    <string name="cd_freeze">Заморозить</string>
+    <string name="cd_unfreeze">Разморозить</string>
+    <string name="cd_screenshot">Скриншот</string>
+    <string name="notification_mirroring_active">Зеркалирование активно</string>
+
+    <!-- Settings screen -->
+    <string name="settings_close">Закрыть</string>
+    <string name="settings_support_app">Поддержать приложение</string>
+    <string name="settings_join_discord">Присоединиться к Discord</string>
+    <string name="cd_drag_reorder">Перетащите для изменения порядка</string>
+    <string name="settings_section_appearance">Внешний вид</string>
+    <string name="settings_global_title">Настройки</string>
+    <string name="settings_accent_color">Акцентный цвет</string>
+    <string name="settings_accent_color_desc">Выберите один из готовых акцентных цветов темы</string>
+    <string name="settings_theme">Тема</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_dark_oled">Тёмная OLED</string>
+    <string name="theme_megingiard">Megingiard</string>
+    <string name="theme_mjolnir">Сталь Мьёльнира</string>
+    <string name="theme_valhalla">Закат Вальхаллы</string>
+    <string name="theme_aurora">Северное сияние</string>
+    <string name="theme_retro_phosphor">Ретро-фосфор</string>
+    <string name="theme_royal_asgard">Королевский Асгард</string>
+    <string name="theme_niflheim">Сумерки Нифльхейма</string>
+    <string name="settings_overlay_position">Размещать панели быстрого меню внизу</string>
+    <string name="settings_overlay_fade_out">Затухание элементов управления</string>
+    <string name="settings_overlay_fade_out_desc">Скрывать панель быстрого меню через несколько секунд бездействия</string>
+    <string name="mirror_edge_blend_label">Смешивание краёв</string>
+    <string name="mirror_edge_blend_strength_off">Выкл.</string>
+
+    <string name="settings_exclude_from_recents">Скрывать из недавних</string>
+    <string name="settings_exclude_from_recents_desc">Скрывать приложение из списка недавних при переключении</string>
+    <string name="settings_accessibility_status">Служба доступности</string>
+    <string name="settings_accessibility_setup">Настроить</string>
+    <string name="settings_color_brightness">Яркость</string>
+    <string name="settings_color_cancel">Отмена</string>
+
+    <!-- Keyboard settings -->
+    <string name="settings_keyboard_title">Настройки клавиатуры</string>
+    <string name="cd_keyboard_trackpoint">Трекпойнт</string>
+    <string name="cd_kb_select_all">Выделить всё</string>
+    <string name="cd_kb_cut">Вырезать</string>
+    <string name="cd_kb_copy">Копировать</string>
+    <string name="cd_kb_paste">Вставить</string>
+    <string name="cd_kb_backspace">Backspace</string>
+    <string name="cd_kb_enter">Enter</string>
+    <string name="cd_kb_layout">Раскладка клавиатуры</string>
+    <string name="cd_kb_collapse">Свернуть клавиатуру</string>
+    <string name="cd_kb_settings">Настройки клавиатуры</string>
+    <string name="settings_kb_layout">Раскладка клавиатуры</string>
+    <string name="settings_kb_touchpad">Тачпад клавиатуры</string>
+    <string name="settings_kb_touchpad_desc">Показывать тачпад поверх клавиатуры</string>
+    <string name="settings_kb_auto_open_on_focus">Автооткрытие при фокусе на тексте</string>
+    <string name="settings_kb_auto_open_on_focus_desc">Автоматически открывать клавиатуру Megingiard на нижнем экране, когда текстовое поле получает фокус на верхнем экране</string>
+    <string name="settings_kb_auto_hide_on_focus_loss">Автоскрытие при потере фокуса</string>
+    <string name="settings_kb_auto_hide_on_focus_loss_desc">Автоматически закрывать автоматически открытую клавиатуру, когда фокус уходит из текстового поля или приложение на верхнем экране переключается</string>
+
+    <!-- Input method (touchpad + keyboard trackpoint) -->
+
+    <!-- Mirror session state persistence -->
+    <!-- MacroPad tool -->
+    <string name="macropad_no_profile">Профиль не настроен.\nОткройте настройки, чтобы создать раскладку.</string>
+    <string name="macropad_empty_layout_pill_title">Коснитесь в любом месте, чтобы настроить раскладку</string>
+    <string name="macropad_empty_layout_pill_hint">Смахните от края, чтобы открыть быстрое меню</string>
+
+    <!-- MacroPad editor -->
+    <string name="macropad_editor_title">Изменить раскладку</string>
+    <string name="macropad_editor_add_button">Добавить кнопку</string>
+    <string name="macropad_editor_add">Добавить</string>
+    <string name="macropad_editor_delete_button">Удалить</string>
+    <string name="macropad_editor_button_label">Подпись</string>
+    <string name="macropad_editor_button_shape">Форма кнопки</string>
+    <string name="macropad_editor_shape_circle">Круг</string>
+    <string name="macropad_editor_shape_square">Квадрат</string>
+    <string name="macropad_editor_shape_rounded_square">Скруглённый квадрат</string>
+    <string name="macropad_editor_shape_hexagon_1">Шестиугольник 1</string>
+    <string name="macropad_editor_shape_hexagon_2">Шестиугольник 2</string>
+    <string name="macropad_editor_shape_pentagon_1">Пятиугольник 1</string>
+    <string name="macropad_editor_shape_pentagon_2">Пятиугольник 2</string>
+    <string name="macropad_editor_shape_octagon">Восьмиугольник</string>
+    <string name="macropad_editor_shape_diamond">Ромб</string>
+    <string name="macropad_editor_shape_triangle_up">Треугольник вверх</string>
+    <string name="macropad_editor_shape_triangle_down">Треугольник вниз</string>
+    <string name="macropad_editor_shape_triangle_left">Треугольник влево</string>
+    <string name="macropad_editor_shape_triangle_right">Треугольник вправо</string>
+    <string name="macropad_editor_shape_icon_only">Только значок</string>
+    <string name="macropad_modifier_none">—</string>
+    <string name="macropad_picker_label_key">Клавиша</string>
+    <string name="macropad_picker_label_mod_1">Модификатор 1</string>
+    <string name="macropad_picker_label_mod_2">Модификатор 2</string>
+    <string name="macropad_picker_label_button">Кнопка</string>
+    <string name="macropad_picker_label_extra_1">Доп. 1</string>
+    <string name="macropad_picker_label_extra_2">Доп. 2</string>
+    <string name="macropad_picker_label_extra_3">Доп. 3</string>
+    <string name="macropad_trackpoint_mode_title">Режим отслеживания</string>
+    <string name="macropad_trackpoint_mode_mouse">Относительная мышь</string>
+    <string name="macropad_trackpoint_mode_mouse_desc">Перемещает курсор с помощью событий относительного движения мыши</string>
+    <string name="macropad_trackpoint_mode_touch">Виртуальное касание</string>
+    <string name="macropad_trackpoint_mode_touch_desc">Преобразует свайпы в абсолютные касания экрана</string>
+    <string name="macropad_trackpoint_sensitivity_title">Чувствительность указателя</string>
+    <string name="macropad_trackpoint_sensitivity_desc">Множитель скорости движения курсора и свайпов</string>
+    <string name="macropad_fullscreen_mouse_sensitivity_title">Чувствительность мыши</string>
+    <string name="macropad_fullscreen_mouse_sensitivity_desc">Множитель скорости относительного движения мыши в полноэкранном режиме</string>
+    <string name="macropad_editor_section_haptic">Тактильная отдача</string>
+    <string name="macropad_haptic_off">Выкл.</string>
+    <string name="macropad_haptic_light">Слабая</string>
+    <string name="macropad_haptic_medium">Средняя</string>
+    <string name="macropad_haptic_strong">Сильная</string>
+    <string name="macropad_haptic_custom">Своя</string>
+    <string name="macropad_haptic_custom_duration">Длительность</string>
+    <string name="macropad_haptic_custom_amplitude">Амплитуда</string>
+    <string name="macropad_device_disabled_keyboard">Клавиатура отключена для этой раскладки</string>
+
+    <!-- Keyboard trackpoint virtual mouse buttons -->
+    <string name="kb_mouse_btn_left">ЛКМ</string>
+    <string name="kb_mouse_btn_middle">СКМ</string>
+    <string name="kb_mouse_btn_right">ПКМ</string>
+    <string name="kb_mouse_btn_4">M4</string>
+    <string name="kb_mouse_btn_5">M5</string>
+    <!-- Keyboard trackpoint mouse button position setting -->
+    <string name="macropad_device_disabled_mouse">Мышь отключена для этой раскладки</string>
+    <string name="macropad_device_disabled_touch">Касания отключены для этой раскладки</string>
+    <string name="macropad_device_disabled_gamepad">Геймпад отключён для этой раскладки</string>
+    <string name="macropad_device_disabled_macro_privd">Для макросов требуется системная служба Megingiard. Активируйте службу в настройках.</string>
+    <string name="macropad_device_disabled_gamepad_privd">Для кнопок геймпада требуется системная служба Megingiard. Активируйте службу в настройках.</string>
+    <string name="macropad_macro_privd_required_banner">Для создания, редактирования, проверки и выполнения макросов требуется системная служба Megingiard. Активируйте службу в настройках.</string>
+    <string name="macropad_editor_delete_profile">Удалить профиль</string>
+    <string name="macropad_editor_delete_layout">Удалить раскладку</string>
+    <string name="macropad_editor_cancel">Отмена</string>
+
+    <!-- Profile settings -->
+    <string name="profile_settings_name">Название профиля</string>
+    <string name="profile_settings_search_apps">Поиск приложений</string>
+    <string name="profile_settings_no_apps">Приложения не найдены</string>
+    <string name="profile_settings_app_assigned">(назначено)</string>
+
+    <!-- MacroPad icon picker -->
+    <string name="macropad_icon_picker_title">Выбрать значок</string>
+    <string name="macropad_icon_picker_search">Поиск значков</string>
+    <string name="macropad_icon_picker_no_results">Значки не найдены</string>
+    <string name="macropad_icon_picker_filled">Залитые</string>
+    <string name="macropad_icon_clear_confirm_title">Очистить выбранный значок?</string>
+
+    <!-- Configuration export/import -->
+    <string name="settings_section_config">Обмен и резервное копирование</string>
+    <string name="settings_section_scraping">Загрузка обложек</string>
+    <string name="settings_restore_defaults">Удалить все пользовательские профили</string>
+    <string name="settings_restore_defaults_desc">Удаляет все профили и создаёт пустой профиль по умолчанию</string>
+    <string name="settings_restore_defaults_toast">Все пользовательские профили удалены</string>
+    <string name="settings_restore_defaults_countdown">%1$d с</string>
+    <string name="settings_cancel">Отмена</string>
+    <string name="settings_config_export">Создать резервную копию</string>
+    <string name="settings_config_import">Восстановить из копии</string>
+    <string name="settings_config_export_profile">Поделиться профилем</string>
+    <string name="settings_config_import_profile">Импортировать общий профиль</string>
+    <string name="settings_config_section_sharing">Обмен профилями</string>
+    <string name="settings_config_section_backup">Резервное копирование и восстановление</string>
+    <string name="settings_add_to_obtainium">Добавить в Obtainium</string>
+
+    <!-- Export metadata configuration -->
+    <string name="config_export_author">Автор</string>
+    <string name="config_export_author_desc">Имя создателя или автора в метаданных</string>
+    <string name="config_export_description">Описание</string>
+    <string name="config_export_description_desc">Краткое описание или заметки об этом экспорте</string>
+    <string name="config_export_include_backgrounds_desc">Включить пользовательские фоновые обои в файл .mgrd</string>
+    <string name="config_export_share_via">Поделиться через…</string>
+    <string name="config_export_share_via_desc">Отправить файл .mgrd напрямую через меню «Поделиться» Android</string>
+    <string name="config_export_save_to_device">Сохранить на устройство</string>
+    <string name="config_export_save_to_device_desc">Сохранить файл .mgrd в выбранную папку на этом устройстве</string>
+    <string name="config_share_chooser_title">Поделиться файлом Megingiard</string>
+    <string name="config_import_link_to_target">Связать с %1$s</string>
+    <string name="config_import_link_to_target_desc">Автоматически связать импортированный профиль с этой игрой или приложением</string>
+    <string name="macropad_editor_share_profile_desc">Экспортировать и поделиться этим профилем как файлом .mgrd</string>
+    <string name="macropad_editor_import_profile_desc">Импортировать общий профиль .mgrd к существующим профилям</string>
+    <string name="integration_home_share_profile_cd">Поделиться профилем</string>
+    <string name="integration_home_import_profile_cd">Импортировать общий профиль</string>
+
+    <!-- Import preview dialog -->
+    <string name="config_import_title">Импорт конфигурации</string>
+    <string name="config_import_tags_label">Теги</string>
+    <string name="config_import_sections_label">Содержит</string>
+    <string name="config_import_section_global">Глобальные настройки</string>
+    <string name="config_import_section_mirror">Настройки зеркалирования</string>
+    <string name="config_import_section_touchpad">Настройки тачпада</string>
+    <string name="config_import_section_keyboard">Настройки клавиатуры</string>
+    <string name="config_import_section_macropad">MacroPad (профилей: %1$d, макросов: %2$d)</string>
+    <string name="config_import_section_macropad_settings">Настройки MacroPad</string>
+    <string name="config_import_section_settings">Настройки (глобальные / инструментов)</string>
+    <string name="config_import_meta_author">Автор: %1$s</string>
+    <string name="config_import_warning">Новые профили и макросы будут добавлены к существующим.</string>
+    <string name="config_import_warning_backup">Новые профили будут добавлены к существующим. Настройки приложения будут перезаписаны.</string>
+    <string name="config_import_warning_profile">Профили будут добавлены к существующим. Настройки приложения из этого файла будут проигнорированы.</string>
+    <string name="config_profile_export_select">Профиль для обмена</string>
+    <string name="config_profile_export_select_desc">Выберите профиль, которым хотите поделиться</string>
+    <string name="config_profile_import_success">Профиль успешно импортирован.</string>
+    <string name="config_import_confirm">Импортировать</string>
+    <string name="config_import_cancel">Отмена</string>
+
+    <!-- Export/import results -->
+    <string name="config_export_success">Конфигурация успешно экспортирована.</string>
+    <string name="config_profile_export_success">Профиль успешно экспортирован.</string>
+    <string name="config_import_success">Конфигурация успешно импортирована.</string>
+    <string name="config_error_title">Ошибка</string>
+    <string name="config_error_unknown">Произошла непредвиденная ошибка.</string>
+    <string name="config_ok">ОК</string>
+
+    <!-- MacroPad action picker labels -->
+    <string name="macropad_action_keyboard_key">Клавиша клавиатуры</string>
+    <string name="macropad_action_gamepad_button">Кнопка геймпада</string>
+    <string name="macropad_action_analog_stick_left">Левый стик (эмуляция)</string>
+    <string name="macropad_action_analog_stick_right">Правый стик (эмуляция)</string>
+    <string name="macropad_gamepad_control_type_title">Тип управления геймпада</string>
+    <string name="macropad_gamepad_control_type_desc">Выберите комбинацию кнопок или непрерывный виртуальный аналоговый стик</string>
+    <string name="macropad_analog_stick_sensitivity_title">Чувствительность стика</string>
+    <string name="macropad_analog_stick_sensitivity_desc">Множитель радиального отклонения для достижения полного наклона стика</string>
+    <string name="macropad_analog_stick_floating_title">Плавающий центр</string>
+    <string name="macropad_analog_stick_floating_desc">Привязывать нейтральное положение (0, 0) к точке касания пальца, а не к центру площадки</string>
+    <string name="macropad_action_mouse_button">Кнопка мыши</string>
+    <string name="macropad_action_scroll_wheel">Колесо прокрутки</string>
+    <string name="macropad_action_trackpoint">Трекпойнт (относительная мышь)</string>
+    <string name="macropad_action_layout_next">Следующая раскладка</string>
+    <string name="macropad_action_layout_previous">Предыдущая раскладка</string>
+    <string name="macropad_action_profile_switcher">Переключатель профилей</string>
+    <string name="macropad_action_mirror_play_stop">Зеркалирование: старт/стоп</string>
+    <string name="macropad_action_mirror_freeze">Зеркалирование: заморозка</string>
+    <string name="macropad_action_mirror_viewport_edit">Область зеркалирования</string>
+    <string name="macropad_action_mirror_touch_projection">Проекция касаний</string>
+    <string name="macropad_action_fullscreen_mouse">Полноэкранная мышь</string>
+    <string name="macropad_action_fullscreen_keyboard">Полноэкранная клавиатура</string>
+    <string name="macropad_action_screenshot_top">Скриншот (верхний экран)</string>
+    <string name="macropad_action_screenshot_bottom">Скриншот (нижний экран)</string>
+    <string name="macropad_action_screenshot_both">Скриншот (оба экрана)</string>
+    <string name="macropad_action_app_launcher">Быстрое переключение приложений</string>
+    <string name="app_launcher_picker_title">Выбрать приложение</string>
+    <string name="app_launcher_picker_select_app">Выберите приложение</string>
+    <string name="app_launcher_button_label_format">Открыть %1$s</string>
+    <string name="floating_bubble_cd">Плавающая кнопка Megingiard</string>
+
+    <!-- MacroPad profile / layout strings -->
+    <string name="settings_macropad_new_profile">Новый профиль</string>
+    <string name="settings_macropad_new_layout">Новая раскладка</string>
+    <string name="settings_macropad_new">Новый</string>
+    <string name="macropad_reorder_profiles">Изменить порядок профилей</string>
+    <string name="macropad_reorder_layouts">Изменить порядок раскладок</string>
+
+    <!-- MacroPad ambient display settings -->
+    <string name="settings_mirror_follow_touch">Фоновое зеркало следует за касанием</string>
+    <string name="settings_mirror_follow_touch_desc">Центрирует область зеркалирования на последней точке касания основного экрана.</string>
+    <string name="settings_mirror_follow_smoothing">Сглаживание</string>
+    <string name="settings_mirror_follow_smoothing_desc">Плавное перемещение области просмотра с экспоненциальным затуханием</string>
+    <string name="settings_mirror_follow_touch_off">Выкл.</string>
+    <string name="settings_mirror_no_cutouts">Окна не заданы. Добавьте окна в редакторе области просмотра.</string>
+    <string name="mirror_empty_cutouts_dialog_title">Зеркалирование экрана</string>
+    <string name="mirror_empty_cutouts_dialog_text">В этой раскладке не настроены окна. Изменить зеркалирование экрана сейчас?</string>
+    <string name="mirror_empty_cutouts_dialog_confirm">Изменить сейчас</string>
+    <string name="mirror_empty_cutouts_dialog_dismiss">Позже</string>
+
+    <string name="settings_macropad_dim">Затемнение</string>
+
+    <!-- MacroPad button action display labels (shown in editor button list) -->
+    <string name="macropad_display_keyboard_key">Клавиша: %s</string>
+    <string name="macropad_display_gamepad_button">Геймпад: %s</string>
+    <string name="macropad_display_mouse_button">Мышь: %s</string>
+    <string name="macropad_display_scroll_wheel">Колесо прокрутки</string>
+    <string name="macropad_display_trackpoint">Трекпойнт</string>
+
+    <!-- Language setting -->
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_system">Как в системе</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_de">Deutsch</string>
+    <string name="settings_language_ru">Русский</string>
+    <string name="settings_language_zh_tw">繁體中文</string>
+    <string name="settings_log_level">Уровень логирования</string>
+    <string name="settings_gamepad_swap_face_buttons">Поменять местами подписи кнопок (A/B и X/Y)</string>
+    <string name="settings_gamepad_swap_face_buttons_desc">Показывать подписи в стиле Nintendo в выборе геймпада (A↔B и X↔Y). Отправляемые коды клавиш не меняются.</string>
+
+    <!-- Megingiard System Service -->
+    <string name="privd_title">Системная служба Megingiard</string>
+    <string name="privd_status_off">Не подключена</string>
+    <string name="privd_status_running_version">Активна (v%1$d)</string>
+    <string name="privd_status_connecting">Подключение…</string>
+    <string name="privd_restart_service">Перезапустить системную службу</string>
+    <string name="privd_restart_service_desc">Переподключиться и проверить фоновую службу</string>
+    <string name="privd_rerun_wizard">Повторить мастер настройки</string>
+    <string name="privd_rerun_wizard_desc">Запустить мастер подключения и развёртывания через отладку по Wi-Fi</string>
+    <string name="btn_exit_app">Выйти из приложения</string>
+    <string name="accessibility_status_active">Активна</string>
+    <string name="privd_action_retry">Повторить автонастройку</string>
+    <string name="privd_toast_accessibility_required">Для автоактивации требуется служба доступности. Включите её в настройках.</string>
+    <string name="privd_toast_all_set">Всё готово! Системная служба Megingiard работает.</string>
+
+    <string name="privd_deadzone_title">Настройка мёртвых зон</string>
+    <string name="privd_deadzone_left">Левый стик</string>
+    <string name="privd_deadzone_right">Правый стик</string>
+
+    <string name="privd_recording_physical_title">Запись ввода контроллера</string>
+    <string name="privd_recording_physical_hint">Нажимайте кнопки и двигайте стики на физическом геймпаде. Паузы бездействия обрезаются автоматически.</string>
+    <string name="privd_recording_physical_stick_neutral">Нейтраль</string>
+    <string name="privd_recording_physical_actions_count" formatted="false">Действий: %1$d</string>
+    <string name="privd_recording_physical_no_buttons">Ожидание ввода с контроллера</string>
+    <string name="privd_recording_physical_dpad_title">D-Pad: %1$s</string>
+    <string name="privd_recording_physical_stick_l_label">Левый стик</string>
+    <string name="privd_recording_physical_stick_r_label">Правый стик</string>
+    <string name="privd_recording_physical_stop">Остановить и сохранить</string>
+    <string name="privd_recording_physical_cancel">Отмена</string>
+
+    <!-- Megingiard System Service — setup wizard -->
+    <string name="privd_wizard_next">Далее</string>
+    <string name="privd_wizard_back">Назад</string>
+    <string name="privd_wizard_close">Готово</string>
+    <string name="privd_wizard_pairing">Подключение</string>
+    <string name="privd_wizard_bootstrapping">Развёртывание</string>
+
+    <string name="privd_wizard_step1_intro">Выполните следующие шаги, чтобы включить отладку по Wi-Fi:</string>
+    <string name="privd_wizard_step1_variant_dev_disabled_title">Если параметры разработчика ещё НЕ активированы:</string>
+    <string name="privd_wizard_step1_substep_1">1. Откройте «Настройки» → «О консоли»</string>
+    <string name="privd_wizard_step1_substep_2">2. Нажмите «Номер сборки» 7 раз, пока не появится сообщение «Вы стали разработчиком!»</string>
+    <string name="privd_wizard_step1_substep_3">3. Вернитесь назад → «Система» → «Для разработчиков»</string>
+    <string name="privd_wizard_step1_substep_4">4. Включите «Отладку по USB»</string>
+    <string name="privd_wizard_step1_substep_5">5. Включите «Отладку по Wi-Fi»</string>
+    <string name="privd_wizard_step1_variant_dev_enabled_title">Если параметры разработчика УЖЕ активны:</string>
+    <string name="privd_wizard_step1_dev_enabled_substep_1">1. Откройте «Настройки» → «Система» → «Для разработчиков»</string>
+    <string name="privd_wizard_step1_dev_enabled_substep_2">2. Включите «Отладку по USB»</string>
+    <string name="privd_wizard_step1_dev_enabled_substep_3">3. Включите «Отладку по Wi-Fi»</string>
+    <string name="privd_wizard_step1_open">Открыть настройки системы</string>
+    <string name="privd_wizard_step1_error_missing_toggles">Чтобы продолжить, включите отладку по USB и отладку по Wi-Fi в параметрах разработчика.</string>
+
+    <string name="privd_wizard_step2_connect_intro">Введите 5-значный порт подключения, указанный в разделе «IP-адрес и порт» главного меню отладки по Wi-Fi.</string>
+    <string name="privd_wizard_step2_connect_example">Пример IP-адреса и порта: 192.168.1.42:</string>
+    <string name="privd_wizard_step3_pair_intro">Нажмите «Подключить устройство с помощью кода подключения» в настройках отладки по Wi-Fi и введите 6-значный код подключения и 5-значный порт сопряжения.</string>
+    <string name="privd_wizard_step3_code_example">Пример кода подключения: </string>
+    <string name="privd_wizard_step3_port_example">Пример IP-адреса и порта сопряжения: 192.168.1.42:</string>
+    <string name="privd_wizard_section_connect">Из меню отладки по Wi-Fi</string>
+    <string name="privd_wizard_field_connect_port">Порт подключения (5 цифр в разделе «IP-адрес и порт»)</string>
+    <string name="privd_wizard_section_pair">Из диалога сопряжения</string>
+    <string name="privd_wizard_field_code">Код подключения Wi-Fi (6 цифр)</string>
+    <string name="privd_wizard_field_pair_port">Порт сопряжения (5 цифр в разделе «Подключить устройство»)</string>
+    <string name="privd_wizard_step2_pair">Подключить</string>
+
+    <string name="privd_wizard_step4_done">Системная служба Megingiard настроена. При следующих запусках приложение подключится автоматически.</string>
+
+    <string name="privd_wizard_checklist_adb">Подключение ADB</string>
+    <string name="privd_wizard_checklist_push">Развёртывание системной службы</string>
+    <string name="privd_wizard_checklist_spawn">Запуск системной службы</string>
+    <string name="privd_wizard_checklist_verify">Проверка подключения</string>
+
+    <string name="privd_error_daemon_unreachable">Системная служба недоступна. Запустите мастер настройки.</string>
+    <string name="privd_error_pairing_failed">Не удалось подключиться. Проверьте адрес, порт и 6-значный код из системного диалога сопряжения.</string>
+    <string name="privd_error_adb_discovery_failed">Не удалось найти конечную точку ADB для отладки по Wi-Fi через mDNS. Убедитесь, что отладка по Wi-Fi включена.</string>
+    <string name="privd_error_adb_connect_failed">Не удалось подключиться к ADB. Повторите сопряжение, если вы ранее отозвали его.</string>
+    <string name="privd_error_adb_pairing_required">Требуется сопряжение ADB. Удалите «Megingiard» в настройках отладки по Wi-Fi и выполните сопряжение заново.</string>
+    <string name="privd_error_bootstrap_push_failed">Не удалось развернуть файлы системной службы. Проверьте свободное место в /data/local/tmp.</string>
+    <string name="privd_error_bootstrap_spawn_failed">Не удалось запустить процесс системной службы.</string>
+    <string name="privd_error_bootstrap_provision_failed">Не удалось создать ключ безопасности службы. Повторите мастер настройки.</string>
+    <string name="privd_error_version_mismatch">Версия системной службы не совпадает. Нажмите «Автонастройка» или «Подключиться», чтобы обновить службу.</string>
+    <string name="settings_jump_general">Общие</string>
+    <string name="settings_jump_appearance">Внешний вид</string>
+    <string name="settings_jump_config">Обмен и копии</string>
+    <string name="settings_jump_scraping">Обложки</string>
+    <string name="settings_jump_updates">Обновления</string>
+    <string name="settings_jump_input">Ввод</string>
+    <string name="settings_jump_diagnostics">Диагностика</string>
+    <string name="settings_section_input">Ввод</string>
+    <string name="settings_name_error_empty">Имя не может быть пустым.</string>
+    <string name="settings_name_error_duplicate">Это имя уже существует.</string>
+
+    <string name="wrong_screen_retry">Повторить определение</string>
+    <string name="wrong_screen_help_title">Инструкция по настройке и размещению</string>
+    <string name="wrong_screen_help_step1">1. Откройте Megingiard заново на дополнительном экране и нажмите «Повторить».</string>
+    <string name="wrong_screen_help_step2">2. Совет: если лаунчер поддерживает, закрепите Megingiard на нижнем экране, чтобы он оставался на месте.</string>
+    <string name="wrong_screen_help_step3">3. Режим фокуса: установите в настройках консоли режим фокуса «Основной экран», поскольку Megingiard использует только сенсорное управление.</string>
+    <string name="mirror_control_label_start">Старт</string>
+    <string name="mirror_control_label_stop">Стоп</string>
+    <string name="mirror_control_label_freeze">Заморозка</string>
+    <string name="mirror_control_label_unfreeze">Разморозка</string>
+    <string name="quick_menu_take_screenshot">Сделать скриншот</string>
+    <string name="quick_menu_screenshot_top">Верхний</string>
+    <string name="quick_menu_screenshot_bottom">Нижний</string>
+    <string name="quick_menu_screenshot_both">Оба</string>
+    <string name="cd_screenshot_top">Сделать скриншот верхнего экрана</string>
+    <string name="cd_screenshot_bottom">Сделать скриншот нижнего экрана</string>
+    <string name="cd_screenshot_both">Сделать скриншот обоих экранов</string>
+    <string name="screenshot_saved">Скриншот сохранён в Pictures/Megingiard</string>
+    <string name="screenshot_failed">Не удалось сохранить скриншот</string>
+
+    <!-- Exit confirmation dialog -->
+    <string name="exit_dialog_title">Выход из Megingiard</string>
+    <string name="exit_dialog_message">Закрыть приложение?</string>
+    <string name="exit_dialog_confirm">Закрыть</string>
+    <string name="exit_dialog_cancel">Отмена</string>
+
+    <!-- MacroPad macro action -->
+    <string name="macropad_action_macro">Макрос</string>
+    <string name="macropad_display_macro">Макрос: %s</string>
+
+    <!-- MacroPad macro picker (PadActionPicker) -->
+    <string name="macropad_picker_folder_empty">Макросы недоступны</string>
+
+    <!-- MacroPad editor toolbar -->
+    <string name="macropad_editor_manage_macros">Макросы</string>
+
+    <!-- MacroPad editor grid -->
+
+    <!-- MacroPad editor section headers -->
+    <string name="macropad_editor_section_layout">Раскладка</string>
+    <string name="macropad_editor_section_automation">Автоматизация</string>
+    <string name="macropad_editor_section_buttons">Кнопки</string>
+    <string name="macropad_editor_section_button_settings">Настройки кнопки</string>
+    <string name="macropad_editor_section_button_colors">Цвета кнопок</string>
+    <string name="macropad_editor_section_shape_size">Форма и размер</string>
+    <string name="macropad_macro_section_steps">Шаги макроса</string>
+    <string name="macropad_macro_section_action_details">Детали действия</string>
+    <string name="macropad_macro_section_timing">Тайминг</string>
+    <string name="macropad_editor_section_save">Сохранить</string>
+    <string name="macropad_editor_section_save_and_delete">Сохранить и удалить</string>
+    <string name="settings_section_scrolling">Прокрутка</string>
+
+    <!-- MacroPad editor layout settings — button color style -->
+
+    <!-- Layout background image settings -->
+    <string name="layout_settings_bg_image_none">Ничего не выбрано</string>
+    <string name="layout_settings_bg_image_use_as_mask">Использовать как маску</string>
+    <string name="layout_settings_bg_image_use_as_mask_desc">Рисовать фоновое изображение поверх окон зеркалирования. Полезно для PNG с прозрачностью.</string>
+    <string name="layout_settings_bg_image_crop">Обрезка</string>
+    <string name="layout_settings_bg_image_crop_desc">Сведите пальцы для масштабирования и перетаскивайте фоновое изображение на нижнем экране.</string>
+    <string name="layout_settings_bg_image_crop_disabled_stretch">Обрезка и позиционирование недоступны при растягивании.</string>
+    <string name="layout_settings_bg_scale_mode">Масштабирование</string>
+    <string name="layout_settings_bg_scale_mode_desc">Выберите, как фоновое изображение подстраивается под соотношение сторон экрана.</string>
+    <string name="bg_scale_mode_fill">Заполнение</string>
+    <string name="bg_scale_mode_fit">Вписать</string>
+    <string name="bg_scale_mode_stretch">Растянуть</string>
+    <string name="layout_settings_bg_image_adjustments">Настройки изображения</string>
+    <string name="layout_settings_bg_section_title">Фон</string>
+    <string name="layout_settings_bg_image_dimming_title">Затемнение</string>
+
+    <!-- Layout mask image settings -->
+    <string name="layout_settings_mask_section_title">Маска</string>
+    <string name="layout_settings_mask_image_none">Ничего не выбрано</string>
+    <string name="layout_settings_mask_image_browse_local">Выбрать локальные изображения</string>
+    <string name="layout_settings_mask_image_adjustments">Настройки изображения</string>
+    <string name="layout_settings_mask_scale_mode_desc">Выберите, как изображение маски подстраивается под соотношение сторон экрана.</string>
+    <string name="layout_settings_mask_image_crop_desc">Сведите пальцы для масштабирования и перетаскивайте изображение маски на нижнем экране.</string>
+    <string name="layout_settings_mask_image_crop_disabled_stretch">Обрезка и позиционирование недоступны при растягивании.</string>
+    <!-- Automatic Layout Switching & Visual Anchor -->
+    <string name="layout_settings_auto_switch_section_title">Визуальный якорь</string>
+    <string name="layout_settings_auto_switch_title">Визуальный якорь</string>
+    <string name="layout_settings_auto_switch_enabled_desc">Визуальный якорь активен • Замораживает или размывает окна при отсутствии содержимого</string>
+    <string name="layout_settings_auto_switch_disabled_desc">Замораживать или размывать окна либо переключать раскладки, когда нужное содержимое не отображается на экране</string>
+    <string name="layout_settings_visual_anchor_title">Визуальный якорь</string>
+    <string name="layout_settings_visual_anchor_desc">Отслеживает опорную область на основном дисплее, чтобы замораживать или размывать окна, когда нужное содержимое не отображается в игре.</string>
+    <string name="layout_settings_visual_anchor_position_title">Разместить визуальный якорь</string>
+    <string name="layout_settings_visual_anchor_position_desc">Настройте опорную ограничивающую рамку на основном дисплее</string>
+    <string name="layout_settings_visual_anchor_calibrate_title">Калибровать визуальный якорь</string>
+    <string name="layout_settings_visual_anchor_calibrate_desc">Собрать образцы опорной области для определения стабильных якорных точек</string>
+    <string name="layout_settings_visual_anchor_recalibrate_title">Перекалибровать визуальный якорь</string>
+    <string name="layout_settings_visual_anchor_recalibrate_desc">Обновить якорные точки по живому экрану игры</string>
+    <string name="layout_settings_visual_anchor_status_calibrated">Калибровано (опорных точек: %1$d)</string>
+    <string name="layout_settings_visual_anchor_match_threshold_title">Требуемая доля совпадений</string>
+    <string name="layout_settings_visual_anchor_match_threshold_desc">Минимальная доля опорных точек, которые должны совпасть, чтобы якорь считался присутствующим</string>
+    <string name="layout_settings_visual_anchor_stream_delay_desc">Буферизация кадров для устранения визуальных разрывов при исчезновении интерфейса</string>
+    <string name="layout_settings_visual_anchor_freeze_title">Замораживать неактивные окна</string>
+    <string name="layout_settings_visual_anchor_freeze_desc">Удерживать последний корректный кадр при потере визуального якоря. Если выключено, окна продолжают показывать прямой эфир.</string>
+    <string name="layout_settings_visual_anchor_blur_title">Размывать неактивные окна</string>
+    <string name="layout_settings_visual_anchor_blur_desc">Применять размытие по типу матового стекла при потере визуального якоря.</string>
+    <string name="layout_settings_visual_anchor_remove_title">Удалить калибровку якоря</string>
+    <string name="layout_settings_visual_anchor_remove_desc">Удалить калиброванную подпись якоря и отключить визуальный якорь</string>
+
+    <string name="settings_profile_automation_header">Автоматизация</string>
+    <string name="settings_profile_auto_layout_switching_title">Автоматическое переключение раскладок</string>
+    <string name="settings_profile_auto_layout_switching_desc">Автоматически переключаться на первую раскладку этого профиля, чей визуальный якорь присутствует на экране</string>
+    <string name="automation_layout_anchors_section_title">Якоря раскладок</string>
+    <string name="automation_no_anchors_warning">В этом профиле нет раскладок с калиброванным визуальным якорем. Настройте якоря ниже, чтобы включить автоматическое переключение.</string>
+    <string name="automation_anchors_status_summary">Раскладок с калиброванным визуальным якорем: %1$d из %2$d.</string>
+    <string name="automation_configure_anchors_title">Настроить якоря раскладок</string>
+    <string name="automation_configure_anchors_desc">Настройте визуальные якоря, чтобы замораживать окна или переключать раскладки, когда нужное содержимое не отображается</string>
+    <string name="automation_anchor_present_badge">ПРИСУТСТВУЕТ</string>
+    <string name="automation_anchor_lost_badge">ПОТЕРЯН</string>
+    <string name="automation_anchor_active_badge">Активен</string>
+    <string name="automation_anchor_calibrated_badge">Калиброван</string>
+    <string name="automation_anchor_configure_badge">Настроить</string>
+    <string name="automation_anchor_not_configured">Визуальный якорь не настроен</string>
+
+    <string name="layout_settings_colors_section_title">Цвета кнопок по умолчанию</string>
+    <string name="layout_settings_color_text">Цвет текста и значка</string>
+    <string name="layout_settings_color_border">Цвет границы</string>
+    <string name="layout_settings_color_bg">Цвет затухания</string>
+    <string name="layout_settings_select_text_color">Выбрать цвет текста и значка</string>
+    <string name="layout_settings_select_border_color">Выбрать цвет границы</string>
+    <string name="layout_settings_select_bg_color">Выбрать цвет затухания</string>
+    <string name="layout_settings_color_neutral">Нейтральный стиль</string>
+    <string name="layout_settings_color_accent">Акцентный цвет</string>
+    <string name="layout_settings_color_layout_default">По умолчанию в раскладке</string>
+    <string name="layout_settings_color_opacity">Непрозрачность</string>
+    <string name="layout_settings_invisible_buttons">Невидимые кнопки</string>
+    <string name="layout_settings_invisible_buttons_desc">Делает кнопки невидимыми при использовании раскладки. При редактировании они остаются видимыми.</string>
+ 
+    <!-- Help menu strings for Layout settings -->
+
+    <!-- Help menu strings for Background settings -->
+    <string name="help_bg_settings_dimming_desc" formatted="false">Затемняет фоновое изображение с помощью ползунка. Затемнение от 0% (без затемнения) до 90% (максимум), чтобы кнопки оставались видимыми.</string>
+
+    <!-- MacroListEditor -->
+    <!-- %1$d = step count, %2$s = total duration text -->
+    <string name="macropad_macro_default_name">Новый макрос</string>
+    <string name="macropad_macro_delete_title">Удалить макрос</string>
+    <string name="macropad_macro_delete_confirm">Удалить этот макрос? Кнопки, которые на него ссылаются, перестанут работать.</string>
+    <string name="macropad_macro_create_title">Создать макрос</string>
+    <string name="macropad_macro_create_record_gamepad_title">Записать ввод контроллера</string>
+    <string name="macropad_macro_create_record_gamepad_desc">Записывайте игровые комбинации, нажатия кнопок и движения аналоговых стиков прямо с контроллера.</string>
+    <string name="macropad_macro_create_record_touch_tap_title">Записать одиночное касание</string>
+    <string name="macropad_macro_create_record_touch_tap_desc">Записать одну целевую координату касания прямо на основном экране.</string>
+    <string name="macropad_macro_create_record_touch_gesture_title">Записать жест касания</string>
+    <string name="macropad_macro_create_record_touch_gesture_desc">Записывать мультитач-перетаскивания, свайпы и рисование прямо на основном экране.</string>
+    <string name="macropad_macro_create_manual_title">Собрать по шагам</string>
+    <string name="macropad_macro_create_manual_desc">Настраивайте шаги ввода вручную с точностью до миллисекунд.</string>
+    <string name="macropad_macro_manual_steps_title">Изменить шаги вручную</string>
+    <string name="macropad_macro_manual_steps_desc">Добавляйте, изменяйте, переупорядочивайте и удаляйте отдельные шаги (настроено шагов: %1$d).</string>
+    <string name="macropad_macro_manual_steps_action">Изменить</string>
+
+    <!-- MacroTimelineEditor -->
+    <string name="macropad_macro_editor_save">Сохранить</string>
+    <string name="macropad_macro_record_gamepad">Записать</string>
+    <string name="macropad_macro_record_touch">Записать</string>
+    <string name="macropad_macro_step_delete_confirm">Удалить этот шаг из макроса?</string>
+    <string name="macropad_macro_recorded_steps_toast_single">Записан 1 шаг</string>
+    <string name="macropad_macro_recorded_steps_toast_multiple">Записано шагов: %1$d</string>
+
+    <!-- Touch recording flow -->
+    <string name="touch_recording_title">Запись касания экрана</string>
+    <string name="touch_recording_mode_tap">Одиночное касание</string>
+    <string name="touch_recording_mode_single_gesture">Одиночный жест касания</string>
+    <string name="touch_recording_mode_gesture">Жест касания</string>
+    <string name="touch_recording_hint_tap">Коснитесь нужного места на основном экране. Позиция касания будет записана автоматически.</string>
+    <string name="touch_recording_hint_single_gesture">Нарисуйте жест одним или несколькими пальцами на основном экране. Запись завершится автоматически, когда все пальцы будут подняты.</string>
+    <string name="touch_recording_hint_gesture">Рисуйте жесты касания на основном экране. По завершении нажмите «Остановить и сохранить».</string>
+    <string name="touch_recording_radar_waiting">Ожидание касания на основном экране</string>
+    <string name="touch_recording_radar_coords">X: %1$.1f%%  Y: %2$.1f%%</string>
+    <string name="touch_recording_actions_tap" formatted="false">Касаний: %1$d</string>
+    <string name="touch_recording_actions_single_gesture" formatted="false">Пальцев: %1$d (точек: %2$d)</string>
+    <string name="touch_recording_actions_gestures" formatted="false">Жестов: %1$d (точек: %2$d)</string>
+    <string name="macropad_macro_test_run">Тестовый запуск</string>
+    <string name="macropad_macro_loop_toggle">Зациклить макрос</string>
+    <string name="macropad_macro_loop_desc">Непрерывно повторять этот макрос</string>
+    <string name="macropad_macro_loop_pause_label">Пауза между повторами</string>
+    <string name="macropad_macro_loop_pause_desc">Задержка между последовательными циклами воспроизведения</string>
+    <string name="macropad_macro_randomize_toggle">Случайный разброс тайминга</string>
+    <string name="macropad_macro_randomize_range_label">Максимальное смещение тайминга</string>
+    <string name="macropad_macro_randomize_desc">При каждом выполнении добавляет случайное количество миллисекунд (до максимума) к заданному времени начала и длительности каждого шага.</string>
+    <string name="macropad_macro_editor_undo">Отменить</string>
+    <string name="macropad_macro_editor_shift_subsequent">Сдвигать последующие шаги</string>
+    <string name="macropad_macro_editor_shift_none">Выкл.</string>
+    <string name="macropad_macro_editor_shift_start_delta">Начало Δ</string>
+    <string name="macropad_macro_editor_shift_end_delta">Конец Δ</string>
+    <!-- MacroStepEditDialog -->
+    <string name="macropad_macro_step_new">Добавить шаг</string>
+    <string name="macropad_macro_step_edit">Изменить шаг</string>
+    <string name="macropad_macro_step_type_keyboard">Клавиша клавиатуры</string>
+    <string name="macropad_macro_step_type_gamepad">Кнопка геймпада</string>
+    <string name="macropad_macro_step_type_joystick">Стик</string>
+    <string name="macropad_macro_step_type_joystick_path">Траектория стика</string>
+    <string name="macropad_macro_step_type_dpad">D-Pad</string>
+    <string name="macropad_macro_step_type_touch">Касание экрана</string>
+    <string name="macropad_macro_step_type_touch_path">Жест касания</string>
+    <string name="macropad_macro_step_type_trigger">Аналоговый триггер</string>
+    <string name="macropad_macro_step_type_trigger_path">Траектория триггера</string>
+    <string name="macropad_macro_create_text_sequence_title">Ввести текстовую последовательность</string>
+    <string name="macropad_macro_create_text_sequence_desc">Создать шаги нажатий клавиш с задержками для текстовой фразы</string>
+    <string name="macropad_macro_text_sequence_title">Текст для ввода</string>
+    <string name="macropad_macro_text_sequence_desc">Введите символы или фразу для преобразования в нажатия клавиш макроса</string>
+    <string name="macropad_macro_text_sequence_placeholder">например, /help, читкод, привет</string>
+    <string name="macropad_macro_text_sequence_info">Автоматически создаёт отдельные шаги нажатия и отпускания клавиш с заданной задержкой между нажатиями.</string>
+    <string name="macropad_macro_key_typing_speed">Длительность нажатия клавиши</string>
+    <string name="macropad_macro_key_typing_speed_desc">Сколько времени каждая клавиша остаётся нажатой</string>
+    <string name="macropad_macro_key_typing_pause">Пауза между клавишами</string>
+    <string name="macropad_macro_key_typing_pause_desc">Задержка между последовательными нажатиями клавиш</string>
+    <string name="macropad_macro_text_sequence_generate_title">Создать нажатия клавиш</string>
+    <string name="macropad_macro_text_sequence_summary">Будет создано шагов клавиатуры: %1$d (~%2$d мс)</string>
+    <string name="macropad_macro_text_sequence_empty_summary">Введите текст выше, чтобы создать шаги нажатий</string>
+    <string name="macropad_macro_text_sequence_generate">Создать шаги</string>
+    <string name="macropad_macro_text_sequence_toast">В макрос добавлено шагов клавиатуры: %1$d</string>
+    <string name="cd_kb_macros">Показать/скрыть панель макросов</string>
+    <string name="kb_macro_quick_row_empty">В активном профиле нет клавиатурных макросов</string>
+    <string name="macropad_macro_step_short_samples_count">(%1$d точек)</string>
+    <string name="macropad_macro_step_joystick_path_short">%1$s (%2$d точек)</string>
+    <string name="macropad_macro_step_touch_path_details">Траектория жеста: записано точек: %1$d.</string>
+    <string name="macropad_macro_step_path_summary_stick">Стик: %1$s</string>
+    <string name="macropad_macro_step_path_summary_samples">Образцов: %1$d</string>
+    <string name="macropad_macro_step_start_ms">Время начала (мс)</string>
+    <string name="macropad_macro_step_duration_ms">Длительность (мс)</string>
+    <string name="macropad_macro_step_stick_left">Левый стик</string>
+    <string name="macropad_macro_step_stick_right">Правый стик</string>
+    <string name="macropad_macro_step_magnitude">Величина: %.1f</string>
+    <string name="macropad_macro_step_direction">Направление</string>
+    <string name="macropad_gamepad_face_label_template">%1$s / %2$s / %3$s</string>
+    <string name="macropad_gamepad_symbol_cross">Крест</string>
+    <string name="macropad_gamepad_symbol_circle">Круг</string>
+    <string name="macropad_gamepad_symbol_triangle">Треугольник</string>
+    <string name="macropad_gamepad_symbol_square">Квадрат</string>
+    <string name="macropad_gamepad_position_south">Юг</string>
+    <string name="macropad_gamepad_position_east">Восток</string>
+    <string name="macropad_gamepad_position_north">Север</string>
+    <string name="macropad_gamepad_position_west">Запад</string>
+    <!-- %1$s = original macro name; result: "Name Copy", "Name Copy (2)", etc. -->
+    <!-- %1$d = time in ms (tick label on the timeline) -->
+    <!-- %1$d = start time ms, %2$d = duration ms -->
+    <string name="macropad_macro_step_timing">@%1$dмс  ⟶  %2$dмс</string>
+    <string name="macropad_macro_reorder_steps_title">Изменить порядок шагов</string>
+    <string name="macropad_macro_reorder_steps_desc">Изменить последовательность выполнения шагов макроса</string>
+    <string name="macropad_macro_reorder_steps_empty">Нет шагов для изменения порядка.</string>
+    <string name="macropad_macro_step_duplicate">Дублировать шаг</string>
+    <string name="macropad_macro_step_duplicate_desc">Создать копию этого шага в конце временной шкалы</string>
+    <string name="macropad_macro_step_delete">Удалить шаг</string>
+    <string name="macropad_macro_step_delete_desc">Удалить этот шаг из временной шкалы макроса</string>
+    <string name="macropad_macro_step_delete_confirm_title">Удалить шаг №%1$d?</string>
+    <string name="macropad_macro_dir_up">Вверх (↑)</string>
+    <string name="macropad_macro_dir_down">Вниз (↓)</string>
+    <string name="macropad_macro_dir_left">Влево (←)</string>
+    <string name="macropad_macro_dir_right">Вправо (→)</string>
+    <string name="macropad_macro_dir_up_left">Вверх-влево (↖)</string>
+    <string name="macropad_macro_dir_up_right">Вверх-вправо (↗)</string>
+    <string name="macropad_macro_dir_down_left">Вниз-влево (↙)</string>
+    <string name="macropad_macro_dir_down_right">Вниз-вправо (↘)</string>
+    <string name="macropad_macro_section_playback">Воспроизведение и цикл</string>
+    <string name="macropad_macro_section_actions">Действия шага</string>
+    <string name="macropad_macro_section_recording">Запись и быстрые действия</string>
+    <string name="macropad_macro_step_start_desc">Смещение на временной шкале при срабатывании действия</string>
+    <string name="macropad_macro_step_duration_desc">Как долго действие остаётся активным</string>
+    <string name="macropad_macro_step_shift_desc">Автоматически корректировать смещения последующих шагов</string>
+    <string name="macropad_macro_step_pos_x">Позиция касания по X</string>
+    <string name="macropad_macro_step_pos_y">Позиция касания по Y</string>
+    <string name="macropad_macro_step_pos_desc" formatted="false">Нормализованные координаты касания на экране (от 0% до 100%)</string>
+    <string name="macropad_macro_test_run_success">Макрос «%1$s» запущен</string>
+
+    <!-- Quick Menu Bar -->
+
+    <!-- Quick Menu -->
+    <string name="quick_menu_profile_label">Профиль</string>
+    <string name="quick_menu_layout_label">Раскладка</string>
+    <string name="quick_menu_edit_layout">Изменить</string>
+    <string name="quick_menu_screen_mirroring">Зеркало</string>
+    <string name="quick_menu_global_settings">Настройки</string>
+    <string name="quick_menu_shut_off_cd">Выключить Megingiard</string>
+    <string name="shut_off_dialog_title">Выключение Megingiard</string>
+    <string name="shut_off_dialog_body">Вы уверены, что хотите закрыть Megingiard?</string>
+    <string name="shut_off_dialog_confirm">Выключить</string>
+    <string name="quick_menu_layout_name_hint">Название раскладки</string>
+
+    <string name="macropad_action_group_keyboard">Клавиатура</string>
+    <string name="macropad_action_group_keyboard_desc">Отправлять отдельные нажатия или комбинации с модификаторами</string>
+    <string name="macropad_action_group_gamepad">Геймпад</string>
+    <string name="macropad_action_group_gamepad_desc">Имитировать кнопки геймпада, триггеры и аналоговые стики</string>
+    <string name="macropad_action_group_mouse">Мышь</string>
+    <string name="macropad_action_group_mouse_desc">Имитировать клики мыши, колесо прокрутки или ввод трекпойнта</string>
+    <string name="macropad_action_group_macro">Макрос</string>
+    <string name="macropad_action_group_macro_desc">Запускать записанную последовательность ввода с таймингами</string>
+    <string name="macropad_action_group_layout">Профиль/раскладка</string>
+    <string name="macropad_action_group_layout_desc">Переключать раскладки или открывать переключатель профилей</string>
+    <string name="macropad_action_group_mirror">Меню зеркалирования</string>
+    <string name="macropad_action_group_mirror_desc">Управлять потоком зеркалирования, заморозкой или проекцией касаний</string>
+    <string name="macropad_action_group_app_launcher">Быстрое переключение приложений</string>
+    <string name="macropad_action_group_app_launcher_desc">Быстро переключаться между Megingiard и другим приложением</string>
+    <string name="macropad_action_group_tools">Инструменты</string>
+    <string name="macropad_action_group_tools_desc">Открывать полноэкранные наложения мыши и клавиатуры, делать скриншоты или останавливать макросы</string>
+    <string name="macropad_editor_button_type">Тип кнопки</string>
+
+    <!-- Log report export -->
+    <string name="settings_save_log_report">Сохранить отчёт журнала</string>
+    <string name="log_report_save_success">Отчёт журнала сохранён.</string>
+    <string name="log_report_save_error">Не удалось сохранить отчёт журнала.</string>
+
+    <!-- Restore backup selection dialog -->
+    <string name="config_restore_dialog_title">Восстановить резервную копию</string>
+    <string name="config_restore_option_external">Внешний файл</string>
+    <string name="config_restore_option_external_sub">Выберите файл .mgrd из хранилища</string>
+    <string name="config_restore_option_internal_sub">Профилей: %1$d • раскладок: %2$d • макросов: %3$d</string>
+    <string name="config_restore_option_internal_sub_with_backgrounds">Профилей: %1$d • раскладок: %2$d • макросов: %3$d • фонов: %4$d</string>
+    <string name="config_restore_automatic_backups">Автоматические резервные копии</string>
+    <string name="config_import_review_title">Проверить и применить</string>
+    <string name="config_import_archive_title">Архив резервных копий Megingiard</string>
+    <string name="config_import_show_details">Показать подробности</string>
+    <string name="config_import_hide_details">Скрыть подробности</string>
+
+    <!-- Copy macros/buttons/layouts to other profiles/layouts -->
+    <string name="macropad_editor_copy_to_layout">Копировать в раскладку</string>
+    <string name="macropad_editor_copy_profile_select">Копировать раскладку в профиль</string>
+    <string name="macropad_editor_copy_layout_select">Выбрать целевую раскладку</string>
+    <string name="macropad_editor_copy_button_duplicate">Дублировать кнопку</string>
+    <string name="macropad_duplicate_profile">Дублировать профиль</string>
+    <string name="macropad_duplicate_layout">Дублировать раскладку</string>
+    <string name="macropad_copy_no_profiles_available">Других профилей нет.</string>
+    <string name="macropad_copy_no_layouts_available">Других раскладок нет.</string>
+
+    <!-- Cutout Layout Editor -->
+    <string name="mirror_editor_add_cutout">Добавить окно</string>
+    <string name="mirror_editor_done">Готово</string>
+    <string name="mirror_editor_aspect_ratio_mode">Фиксированное соотношение сторон</string>
+    <string name="mirror_editor_aspect_ratio_free">Свободно</string>
+    <string name="mirror_editor_aspect_ratio_top">Верх</string>
+    <string name="mirror_editor_aspect_ratio_bottom">Низ</string>
+    <string name="mirror_smoothing_strength_light">Слабое</string>
+    <string name="mirror_smoothing_strength_medium">Среднее</string>
+    <string name="mirror_smoothing_strength_strong">Сильное</string>
+    <string name="mirror_smoothing_strength_off">Выкл.</string>
+    <string name="mirror_editor_no_space">Сначала освободите место на экране для ещё одного окна</string>
+    <string name="mirror_editor_cutout_name_hint">Название окна</string>
+    <string name="mirror_editor_adjust_top_cutout">Настроить верхнее окно</string>
+    <string name="mirror_editor_adjust_bottom_cutout">Настроить нижнее окно</string>
+    <string name="mirror_editor_saved_badge">СОХРАНЕНО</string>
+    <string name="mirror_editor_adjust_toast">Перемещайте с помощью D-Pad. Удерживайте R2 для изменения размера. Удерживайте L2 для точности.</string>
+    <string name="mirror_editor_no_cutouts">Нет окон</string>
+    <string name="mirror_editor_save_changes">Сохранить изменения</string>
+    <string name="mirror_editor_saved_toast">Изменения раскладки сохранены</string>
+    <string name="mirror_editor_minimize">Свернуть</string>
+    <string name="mirror_editor_expand">Развернуть</string>
+    <string name="mirror_editor_hide_background">Скрыть фон</string>
+    <string name="mirror_editor_bg_hidden">Скрыт</string>
+    <string name="mirror_editor_bg_visible">Показан</string>
+    <string name="mirror_editor_bg_none">Нет</string>
+
+    <!-- Cutout Layout Editor Toolbar Short Labels -->
+    <string name="mirror_editor_toolbar_done">Готово</string>
+    <string name="mirror_editor_toolbar_cancel">Отмена</string>
+    <string name="mirror_editor_snap_alignment">Привязка к выравниванию</string>
+    <string name="mirror_editor_snap_alignment_desc">Магнитно привязывать центры окон к другим окнам</string>
+    <string name="mirror_editor_toolbar_shape_circle">Круг</string>
+    <string name="mirror_editor_toolbar_shape_rect">Прямоугольник</string>
+    <string name="settings_mirror_touch_projection">Проекция касаний</string>
+    <string name="settings_mirror_touch_projection_desc">Передавать касания внутри этого окна на основной экран</string>
+    <string name="settings_mirror_cutout_default">Окно</string>
+    <string name="settings_mirror_cutout_default_name_fmt">Окно %1$d</string>
+    <string name="mirror_editor_arrange_cutouts_title">Изменить раскладку зеркалирования экрана</string>
+    <string name="mirror_editor_arrange_cutouts_desc">Перемещайте, изменяйте размер и обрезайте области зеркалирования на холсте</string>
+    <string name="settings_mirror_advanced_title">Дополнительные настройки</string>
+    <string name="settings_mirror_advanced_desc">Настройте затемнение зеркала, смешивание краёв и отслеживание касаний</string>
+    <string name="settings_mirror_cutouts_header">Окна</string>
+    <string name="macropad_cutout_deleted_toast">Окно «%1$s» удалено</string>
+    <string name="macropad_delete_cutout_title">Удалить окно</string>
+    <string name="macropad_delete_cutout_desc">Навсегда удалить это окно из раскладки</string>
+    <string name="mirror_editor_shape_mode">Форма окна</string>
+    <string name="mirror_editor_shape_desc">Переключение между прямоугольным и круглым отображением области просмотра</string>
+    <string name="mirror_editor_rotation_title">Поворот</string>
+    <string name="mirror_editor_rotate_blocked">Невозможно повернуть: мешает другое окно</string>
+    <string name="mirror_editor_flip_title">Отражение</string>
+    <string name="mirror_editor_flip_none">Нет</string>
+    <string name="mirror_editor_flip_horizontal">По горизонтали</string>
+    <string name="mirror_editor_flip_vertical">По вертикали</string>
+    <string name="mirror_editor_flip_both">Оба</string>
+    <string name="settings_mirror_cutout_summary_fmt">Сглаживание: %1$s • Проекция: %2$s</string>
+    <string name="settings_mirror_cutout_summary_with_filter_fmt">Сглаживание: %1$s • %2$s • Проекция: %3$s</string>
+    <string name="settings_mirror_cutout_filter_transparency_mask">Изоляция HUD / интерфейса</string>
+    <string name="settings_cutout_render_above_mask_title">Отрисовывать поверх фоновой маски</string>
+    <string name="settings_cutout_render_above_mask_desc">Отрисовывает это окно поверх фоновых масок раскладки, но ниже кнопок MacroPad</string>
+    <string name="settings_cutout_interactive_viewport_title">Интерактивная область просмотра</string>
+    <string name="settings_cutout_interactive_viewport_desc">Разрешить панорамирование и масштабирование этого окна жестами на дополнительном экране</string>
+    <string name="settings_cutout_snap_back_title">Режим возврата</string>
+    <string name="settings_cutout_snap_back_desc">Выберите, будет ли область просмотра возвращаться при отпускании или оставаться смещённой до двойного касания</string>
+    <string name="settings_cutout_snap_back_instant">Мгновенно (при отпускании)</string>
+    <string name="settings_cutout_snap_back_off">Выкл. (двойное касание для сброса)</string>
+    <string name="settings_cutout_advanced_title">Дополнительные настройки окна</string>
+    <string name="settings_cutout_advanced_desc">Изоляция HUD / интерфейса и настройка полупрозрачности</string>
+    <string name="settings_cutout_convert_smart_title">Изолировать элементы HUD / интерфейса</string>
+    <string name="settings_cutout_convert_smart_desc">Изолирует неподвижные элементы HUD и интерфейса от движущегося фона с помощью маски прозрачности</string>
+    <string name="settings_cutout_recalibrate_smart_title">Перекалибровать маску HUD / интерфейса</string>
+    <string name="settings_cutout_recalibrate_smart_desc">Повторно собирает кадры экрана для обновления маски прозрачности фона</string>
+    <string name="settings_cutout_remove_smart_title">Удалить изоляцию HUD / интерфейса</string>
+    <string name="settings_cutout_remove_smart_desc">Удаляет маску прозрачности фона, возвращая стандартное окно прямого зеркалирования</string>
+    <string name="settings_cutout_sensitivity_title">Чувствительность изоляции</string>
+    <string name="settings_cutout_sensitivity_desc">Управляет порогом удаления фона. Большие значения удаляют больше фона; меньшие сохраняют тонкие линии.</string>
+    <string name="settings_cutout_sensitivity_value_fmt">%1$d%% (%2$d)</string>
+    <string name="settings_cutout_translucency_title">Полупрозрачность окна</string>
+    <string name="settings_cutout_translucency_desc">Восстанавливает полупрозрачные элементы, внутренние детали и эффекты прозрачности</string>
+    <string name="settings_mirror_cutout_translucency_off">Выкл.</string>
+    <string name="settings_cutout_features_section">Функции изоляции</string>
+    <string name="settings_cutout_cavity_healing_title">Заполнение пустот и шкал</string>
+    <string name="settings_cutout_cavity_healing_desc">Заполняет разрывы на границах, чтобы внутренние мини-карты, шкалы здоровья и меняющиеся числа оставались сплошными.</string>
+    <string name="settings_cutout_render_static_title">Отрисовывать как статичный элемент интерфейса</string>
+    <string name="settings_cutout_render_static_desc">Показывает изолированный интерфейс как чистую статичную графику, устраняя просвечивание движущегося фона и шум сжатия видео.</string>
+    <string name="settings_cutout_stream_delay_title">Задержка потока</string>
+    <string name="settings_cutout_stream_delay_desc">Задерживает видео в окне на N кадров, чтобы заморозка и размытие при отсутствии содержимого применялись до смены содержимого</string>
+    <string name="settings_cutout_stream_delay_off">0 кадров (в реальном времени)</string>
+    <string name="settings_cutout_stream_delay_frames">Кадров: %1$d (~%2$d мс)</string>
+    <string name="settings_mirror_auto_tuning_prompt">Изоляция элементов HUD / интерфейса… Двигайте камеру или персонажа в игре! (осталось: %d с)</string>
+    <string name="settings_mirror_auto_tuning_in_progress">Идёт калибровка</string>
+    <string name="settings_mirror_auto_tuning_secondary_prompt">Сбор кадров… Завершите или отмените на дополнительном экране.</string>
+    <string name="settings_mirror_auto_tune_success">HUD / интерфейс изолирован: %s</string>
+    <string name="mirror_calibration_title">Калибровка HUD / интерфейса</string>
+    <string name="mirror_anchor_calibration_title">Калибровка визуального якоря</string>
+    <string name="mirror_calibration_instruction">Верхний экран не перекрыт. Двигайте персонажа или вращайте камеру в игре, чтобы алгоритм мог изолировать элементы HUD и интерфейса от движущегося фона.</string>
+    <string name="mirror_anchor_calibration_instruction">Верхний экран не перекрыт. Двигайте персонажа или вращайте камеру в игре. Динамичные объекты станут прозрачными в предпросмотре. Нажмите «Готово», когда останутся только неподвижные опорные элементы.</string>
+    <string name="mirror_calibration_instruction_preview">Верхний экран не перекрыт. Двигайте персонажа или вращайте камеру в игре. Динамичные объекты станут прозрачными в предпросмотре. Нажмите «Готово», когда нужное содержимое чётко изолируется.</string>
+    <string name="mirror_calibration_cancel">Отмена</string>
+    <string name="mirror_calibration_finish">Готово</string>
+    <string name="mirror_calibration_sampling">Сбор образцов…</string>
+    <string name="mirror_calibration_frames_count">Кадров: %d</string>
+    <string name="mirror_calibration_preview_desc">Предпросмотр калибровки в реальном времени</string>
+    <string name="mirror_calibration_dynamic_pct">Динамика: %d%%</string>
+    <string name="mirror_calibration_time_remaining">Осталось: %d с</string>
+    <string name="settings_cutout_anchor_position_title">Разместить якорь на экране</string>
+    <string name="mirror_anchor_selector_title">Визуальный якорь</string>
+    <string name="mirror_anchor_selector_hint">Поместите рамку над статичным опорным элементом (например, портретом или значком)</string>
+    <string name="mirror_anchor_selector_done">Готово</string>
+    <string name="mirror_calibration_pause">Пауза</string>
+    <string name="mirror_calibration_resume">Продолжить</string>
+    <string name="mirror_calibration_reset">Сбросить калибровку</string>
+    <string name="mirror_calibration_paused_badge">ПАУЗА</string>
+    <string name="mirror_calibration_paused_instruction">Калибровка приостановлена. Измените игровую сцену, вернитесь к виду с якорем и нажмите «Продолжить».</string>
+    <string name="mirror_anchor_calibrate_prompt_title">Калибровать визуальный якорь?</string>
+    <string name="mirror_anchor_calibrate_prompt_message">Откалибровать подпись якоря сейчас с помощью живого видео на дополнительном экране.</string>
+    <string name="mirror_anchor_calibrate_prompt_confirm">Калибровать сейчас</string>
+    <string name="mirror_anchor_calibrate_prompt_confirm_desc">Немедленно начать калибровку присутствия якоря</string>
+    <string name="mirror_anchor_calibrate_prompt_dismiss">Калибровать позже</string>
+    <string name="mirror_anchor_calibrate_prompt_dismiss_desc">Сохранить позицию и вернуться к настройкам раскладки</string>
+    <string name="mirror_anchor_positioning_title">Позиционирование якоря</string>
+    <string name="mirror_anchor_positioning_instruction">Перемещайте и изменяйте размер ограничивающей рамки на верхнем экране. В предпросмотре изолированный якорь отображается в реальном времени.</string>
+    <string name="layout_settings_visual_anchor_test_title">Проверить визуальный якорь</string>
+    <string name="layout_settings_visual_anchor_test_desc">Проверять обнаружение якоря в реальном времени во время игры на верхнем экране</string>
+    <string name="mirror_anchor_test_title">Проверка визуального якоря</string>
+    <string name="mirror_anchor_test_target_label">Целевая подпись</string>
+    <string name="mirror_anchor_test_current_label">Текущий экран</string>
+    <string name="mirror_anchor_test_active">АКТИВЕН</string>
+    <string name="mirror_anchor_test_inactive">НЕ АКТИВЕН</string>
+    <string name="mirror_anchor_test_match_pct">Совпадение: %d%%</string>
+    <string name="mirror_anchor_test_points_counter">%1$d/%2$d точек</string>
+    <string name="mirror_anchor_test_toggle_probes">Показать/скрыть наложение опорных точек</string>
+    <string name="mirror_anchor_test_instruction">Играйте на верхнем экране. Когда опорный элемент виден, индикатор состояния станет АКТИВЕН.</string>
+    <string name="mirror_anchor_test_done">Готово</string>
+    <string name="settings_mirror_projection_on">Вкл.</string>
+    <string name="settings_mirror_projection_off">Выкл.</string>
+    <string name="macropad_editor_section_actions">Действия</string>
+
+    <!-- ── Help tutorial system ──────────────────────────────────────────── -->
+    <!-- Shared -->
+    <string name="help_open_cd">Открыть справку</string>
+    <string name="help_close_cd">Закрыть справку</string>
+
+    <!-- MacroPad Editor help -->
+
+    <!-- Macro List help -->
+
+    <!-- Macro Timeline Editor help -->
+    <string name="help_timeline_name_label">Поле названия макроса</string>
+    <string name="help_timeline_name_desc">Коснитесь текстового поля, чтобы переименовать макрос. Имя сохраняется при нажатии «Сохранить».</string>
+
+    <!-- Ambient / Background Settings help -->
+    <string name="help_ambient_dim_desc" formatted="false">Снижает яркость зеркального дисплея с помощью чёрного затемняющего слоя. 0% — без затемнения; 90% — почти чёрный.</string>
+    <string name="help_ambient_blend_desc">Плавно растворяет края зеркального дисплея внутрь, чтобы содержимое мягко переходило в фон, а не обрезалось резко. Большие значения создают более сильную виньетку.</string>
+
+    <!-- Global Settings card descriptions -->
+    <string name="help_settings_overlay_position_desc">Рекомендуется, если хват рук естественно находится у нижней части устройства: так быстрее открывать быстрое меню свайпом, не сдвигая большие пальцы.</string>
+    <string name="help_settings_language_desc">Меняет язык меню, наложений и обучения. Доступны English, Deutsch, Русский и 繁體中文.</string>
+    <string name="help_settings_theme_desc">Выберите одну из %1$d визуальных тем, включая %2$s.</string>
+    <string name="help_settings_export_desc">Создаёт полную резервную копию пользовательских профилей и конфигураций. Рекомендуется перед обновлением приложения или сбросом настроек.</string>
+    <string name="help_settings_export_profile_desc">Экспортирует один профиль для передачи через другое приложение или сохранения в файл .mgrd, не раскрывая всю конфигурацию приложения.</string>
+    <string name="help_settings_import_profile_desc">Импортирует профиль, которым поделился другой пользователь, из файла .mgrd и добавляет его к существующим профилям, не перезаписывая глобальные настройки.</string>
+    <string name="help_settings_add_to_obtainium_desc">Открывает Obtainium (если установлен) с заранее заполненной ссылкой на репозиторий Megingiard. Если Obtainium не установлен, открывает страницу релизов Obtainium на GitHub в браузере.</string>
+    <string name="help_settings_privd_desc">Устанавливает фоновое системное подключение (через встроенный аппаратный root-мост или отладку по Wi-Fi) для доступа к системным устройствам ввода, недоступным обычным приложениям. Это включает:\n\n• Объединение геймпадов: объединяет виртуальный и физический геймпады, чтобы игры видели только один контроллер (улучшает совместимость).\n• Запись с физического геймпада: запись ввода макросов с физического контроллера.\n• Прямое зеркалирование экрана: запуск зеркалирования без запроса разрешения на захват экрана при каждом запуске.\n• Скриншоты: сохранение скриншотов основного экрана прямо из панели быстрого меню без активного зеркалирования.</string>
+    <string name="help_settings_deadzone_desc">Гарантирует, что запись аналогового стика не захватывает дрейф или шум. Для лучшей точности установите те же проценты, что и в мёртвой зоне в системных настройках консоли.</string>
+    <string name="help_settings_log_level_desc">Для обычной игры оставьте Warn или Info. Устанавливайте Debug или Verbose только при воспроизведении проблемы, чтобы собрать подробные журналы для отчёта об ошибке.</string>
+    <string name="help_settings_save_log_desc">Экспортирует последние системные журналы. Создайте отчёт сразу после возникновения ошибки или сбоя, чтобы приложить его к задаче на GitHub или отчёту разработчику.</string>
+    <!-- Keyboard settings help -->
+    <string name="help_keyboard_settings_layout_desc">Выберите предпочитаемое расположение букв (QWERTY, QWERTZ или AZERTY). Эта настройка влияет только на буквенный (ABC) режим раскладки клавиатуры. Цифровые слои и слои символов одинаковы для всех региональных форматов.</string>
+
+    <!-- Quick Menu help -->
+    <string name="help_quickmenu_title">Быстрое меню — справка</string>
+    <string name="help_quickmenu_intro">Быстрое меню даёт быстрый доступ к профилям, раскладкам и самым частым действиям, не выходя из игры. Коснитесь панели быстрого меню у края экрана, чтобы открыть его; коснитесь затемнения, чтобы закрыть.</string>
+    <string name="help_quickmenu_section_mirror">Управление зеркалированием (верхняя карточка)</string>
+    <string name="help_quickmenu_start_label">Старт / стоп зеркалирования</string>
+    <string name="help_quickmenu_start_desc">Запускает или останавливает захват экрана для зеркалирования.</string>
+    <string name="help_quickmenu_freeze_label">Заморозка / разморозка</string>
+    <string name="help_quickmenu_freeze_desc">Замораживает зеркальное изображение, показывая неподвижный кадр вместо прямого эфира. Полезно, чтобы остановить сцену игры и внимательно её рассмотреть.</string>
+    <string name="help_quickmenu_screenshot_top_label">Скриншот верхнего экрана</string>
+    <string name="help_quickmenu_screenshot_top_desc">Делает скриншот верхнего экрана. Если зеркалирование не активно, для этого требуется подключённая системная служба Megingiard.</string>
+    <string name="help_quickmenu_screenshot_bottom_label">Скриншот нижнего экрана</string>
+    <string name="help_quickmenu_screenshot_bottom_desc">Делает чистый скриншот раскладки нижнего экрана.</string>
+    <string name="help_quickmenu_screenshot_both_label">Скриншот двух экранов</string>
+    <string name="help_quickmenu_screenshot_both_desc">Одновременно делает скриншоты обоих экранов и склеивает их по вертикали в одно двухэкранное изображение.</string>
+    <string name="help_quickmenu_section_macropad">Управление MacroPad (нижняя карточка)</string>
+    <string name="help_quickmenu_profiles_desc">Коснитесь чипа, чтобы мгновенно переключиться на другой игровой профиль (автопереключение отключается). Активный профиль подсвечен. Профили и их раскладки создаются и управляются на экране «Изменить профиль/раскладку».</string>
+    <string name="help_quickmenu_layouts_desc">Коснитесь чипа, чтобы переключиться на другую раскладку текущего профиля (автопереключение отключается). Здесь показаны только раскладки, включённые в редакторе.</string>
+    <string name="help_quickmenu_auto_switch_label">Автопереключение</string>
+    <string name="help_quickmenu_auto_switch_desc">Включает и выключает динамическое автосопоставление. Когда включено, профили, раскладки и экраны компаньона переключаются автоматически в зависимости от активной игры, эмулятора и якорей на экране. Когда выключено, автоматическое переключение приостанавливается.</string>
+    <string name="help_quickmenu_view_switch_label">Переключиться в центр / игровой профиль</string>
+    <string name="help_quickmenu_view_switch_desc">Вручную переключает между экраном «Центр управления» и раскладкой активного игрового профиля (автопереключение отключается).</string>
+    <string name="help_quickmenu_edit_desc">Открывает экран «Изменить профиль/раскладку», где можно добавлять, перемещать и настраивать кнопки, управлять профилями и раскладками, создавать и редактировать макросы.</string>
+    <string name="help_quickmenu_settings_desc">Открывает экран настроек для конфигурации всего приложения: тема, акцентный цвет, автозапуск зеркалирования и настройка системной службы Megingiard.</string>
+    <string name="help_quickmenu_shut_off_label">Выключить приложение</string>
+    <string name="help_quickmenu_shut_off_desc">Корректно закрывает Megingiard, останавливая зеркалирование экрана и фоновые службы.</string>
+    <string name="help_quickmenu_help_label">Справка (этот экран)</string>
+    <string name="help_quickmenu_help_desc">Открывает эту справку с описанием каждого элемента управления быстрого меню.</string>
+
+    <!-- Companion Hub help -->
+    <string name="help_companion_hub_title">Центр управления — справка</string>
+    <string name="help_companion_hub_intro">Экран «Центр управления» — центральная панель на дополнительном дисплее для управления макросами активной игры, состояния игры и быстрого доступа к инструментам компаньона.</string>
+    <string name="help_companion_hub_sec_hero">Активная игра и профиль управления</string>
+    <string name="help_companion_hub_hero_show_desc">Открывает сенсорную раскладку MacroPad для активной игры во весь экран на нижнем дисплее.</string>
+    <string name="help_companion_hub_hero_edit_desc">Запускает редактор профилей и раскладок для настройки позиций кнопок, оформления и назначения макросов.</string>
+    <string name="help_companion_hub_hero_create_desc">Создаёт новый отдельный профиль управления MacroPad, заранее связанный с активной или выбранной игрой.</string>
+    <string name="help_companion_hub_hero_link_desc">Связывает существующий пользовательский профиль управления MacroPad с активной или выбранной игрой.</string>
+    <string name="help_companion_hub_hero_share_desc">Экспортирует и передаёт активный или связанный профиль как файл .mgrd.</string>
+    <string name="help_companion_hub_hero_import_desc">Импортирует общий профиль .mgrd и при желании связывает его с текущей обнаруженной игрой или приложением.</string>
+    <string name="help_companion_hub_sec_tools">Инструменты компаньона</string>
+    <string name="help_companion_hub_macropad_desc">Быстрый ярлык для открытия активной сенсорной поверхности MacroPad.</string>
+    <string name="help_companion_hub_settings_desc">Доступ к настройкам приложения: цвета темы, состояние системной службы, мёртвые зоны ввода и резервные копии конфигурации.</string>
+    <string name="help_companion_hub_keyboard_desc">Показать/скрыть полноэкранное наложение виртуальной сенсорной клавиатуры для ввода текста.</string>
+    <string name="help_companion_hub_touchpad_desc">Показать/скрыть полноэкранный виртуальный тачпад для точного управления мышью и курсором.</string>
+
+    <!-- Welcome Tutorial & Reset -->
+    <string name="welcome_title">Добро пожаловать в Megingiard!</string>
+    <string name="welcome_desc">Megingiard — приложение-компаньон для двухэкранных Android-консолей. Оно позволяет настраивать пользовательские профили MacroPad, раскладки виртуальной клавиатуры, виртуальные тачпады и зеркалирование экрана между дисплеями.</string>
+    <string name="welcome_help_title">Как получить помощь</string>
+    <string name="welcome_help_intro">Ищите значок справки (?) в правом верхнем углу каждого экрана, чтобы открыть подробные руководства и рекомендации по этой функции.</string>
+    <string name="settings_reset_tutorials">Сбросить обучение</string>
+    <string name="settings_reset_tutorials_desc">Сбросить все обучающие всплывающие окна, чтобы они снова появились при следующем открытии</string>
+    <string name="settings_reset_tutorials_toast">Обучение снова будет показываться</string>
+
+    <!-- Macro Editor Tutorial -->
+
+    <!-- Onboarding Wizard -->
+    <string name="settings_start_welcome_tour">Запустить приветственный тур / быструю настройку</string>
+    <string name="settings_start_welcome_tour_desc">Повторно запустить пошаговое обучение и тур по жестам от края</string>
+    <string name="onboarding_theme_title">Выберите свой стиль</string>
+    <string name="onboarding_theme_desc">Выберите визуальную тему для Megingiard. Её можно изменить в любой момент в настройках.</string>
+    <string name="onboarding_theme_prev">Предыдущая тема</string>
+    <string name="onboarding_theme_next">Следующая тема</string>
+    <string name="onboarding_accessibility_title">Служба доступности</string>
+    <string name="onboarding_accessibility_desc">Служба доступности обязательна для Megingiard. Она нужна для основных функций: автоматического переключения профилей макросов при запуске игр и настройки системной службы Megingiard, а также будущих функций.</string>
+    <string name="onboarding_privd_title">Системная служба Megingiard (рекомендуется!)</string>
+    <string name="onboarding_privd_desc">Обеспечивает прямую передачу касаний с низкой задержкой, точность трекпойнта и запись с физического геймпада без подключения к ПК. Для настройки в один шаг используйте автонастройку.</string>
+    <string name="onboarding_privd_auto_setup">Запустить автонастройку</string>
+    <string name="privd_reconnect_title">Переподключить системную службу Megingiard</string>
+    <string name="privd_reconnect_desc">Системная служба Megingiard была отключена, например из-за перезагрузки устройства или отключения отладки по Wi-Fi.</string>
+    <string name="privd_reconnect_root_bridge_desc">Системная служба Megingiard была отключена. Активируйте системную службу через встроенный аппаратный root-мост, чтобы продолжить.</string>
+    <string name="privd_reconnect_auto_button">Автопереподключение</string>
+    <string name="privd_reconnect_all_set">Всё готово!</string>
+    <string name="privd_reconnect_btn_close">Закрыть</string>
+    <string name="onboarding_privd_stage_dev">Параметры разработчика</string>
+    <string name="onboarding_privd_stage_wireless">Отладка по Wi-Fi</string>
+    <string name="onboarding_privd_stage_pairing">Беспроводное сопряжение ADB</string>
+    <string name="onboarding_privd_stage_daemon">Подключение системной службы</string>
+    <string name="onboarding_privd_wifi_warning">Wi-Fi выключен. Для отладки по Wi-Fi необходимо включить Wi-Fi на устройстве.</string>
+    <string name="onboarding_privd_unsupported_lang_warning">Текущий язык системы (%1$s) пока не поддерживается автонастройкой. Запросите поддержку вашего языка!</string>
+    <string name="onboarding_privd_manual_title">Настроить системную службу вручную</string>
+    <string name="onboarding_privd_manual_step_1">1. Пропустите этот шаг сейчас, перейдя к следующему.</string>
+    <string name="onboarding_privd_manual_step_2">2. Откройте «Настройки» → «Системная служба Megingiard».</string>
+    <string name="onboarding_privd_manual_step_3">3. Следуйте инструкциям по ручному сопряжению, чтобы активировать системную службу.</string>
+    <string name="onboarding_privd_root_bridge_title">Системная служба Megingiard (обнаружен аппаратный мост)</string>
+    <string name="onboarding_privd_root_bridge_desc">Встроенный аппаратный root-мост готов. Активируйте системную службу для объединения геймпадов в один контроллер и прямого зеркалирования дисплея.</string>
+    <string name="onboarding_privd_activate_btn">Активировать системную службу</string>
+    <string name="onboarding_privd_retry_btn">Повторить активацию</string>
+    <string name="onboarding_privd_activating">Подключение к системной службе…</string>
+    <string name="onboarding_privd_daemon_row_label">Системная служба Megingiard</string>
+    <string name="onboarding_accessibility_activate_btn">Включить службу</string>
+    <string name="onboarding_accessibility_activating">Активация службы…</string>
+    <string name="onboarding_finished_title">Всё готово! Готовы к настройке?</string>
+    <string name="onboarding_finished_desc">Вы завершили приветственный тур. Его можно повторить в любой момент в «Настройках» → «Общие».</string>
+    <string name="onboarding_btn_next">Далее</string>
+    <string name="onboarding_btn_back">Назад</string>
+    <string name="onboarding_btn_finish">Да, я хочу это сделать!</string>
+    <!-- Quick Menu Tutorial -->
+    <string name="quick_menu_tutorial_title">Открытие меню</string>
+    <string name="quick_menu_tutorial_body">Смахните любую из 3 панелей быстрого меню, чтобы попробовать жесты! Если провести панель дальше порога, жест подтверждается галочкой при правильном выполнении.</string>
+    <string name="quick_menu_label_keyboard">Клавиатура</string>
+    <string name="quick_menu_label_menu">Меню</string>
+    <string name="quick_menu_label_mouse">Мышь</string>
+
+    <!-- SteamGridDB integration -->
+    <string name="settings_steamgriddb_token">API-токен SteamGridDB</string>
+    <string name="settings_steamgriddb_token_desc">Требуется для загрузки фоновых изображений с steamgriddb.com. Создайте токен в настройках профиля на их сайте.</string>
+    <string name="settings_steamgriddb_token_placeholder">Введите API-ключ</string>
+    <string name="settings_steamgriddb_test_title">Проверить подключение</string>
+    <string name="settings_steamgriddb_test_desc">Проверить, что API-токен действителен и позволяет подключиться к SteamGridDB.</string>
+    <string name="settings_steamgriddb_test_btn">Проверить</string>
+    <string name="settings_steamgriddb_status_testing">Проверка</string>
+    <string name="settings_steamgriddb_status_connected">Подключено</string>
+    <string name="settings_steamgriddb_status_invalid">Неверный токен (401)</string>
+    <string name="settings_steamgriddb_status_offline">Нет подключения</string>
+    <string name="settings_steamgriddb_status_rate_limited">Превышен лимит запросов (429)</string>
+    <string name="settings_steamgriddb_status_unreachable">Недоступно</string>
+    <string name="settings_steamgriddb_status_error">Ошибка подключения</string>
+    <string name="layout_settings_bg_image_scrape">Загрузить с SteamGridDB</string>
+    <string name="layout_settings_bg_image_browse_local">Выбрать локальные изображения</string>
+    <string name="steamgriddb_token_missing_title">Требуется API-токен</string>
+    <string name="steamgriddb_token_missing_message">Для загрузки обложек из SteamGridDB требуется API-токен. Создайте API-ключ в настройках аккаунта SteamGridDB и добавьте его в настройках Megingiard.</string>
+    <string name="steamgriddb_scrape_search_title">Поиск игры</string>
+    <string name="steamgriddb_scrape_search_desc">Искать постеры, баннеры и логотипы в SteamGridDB</string>
+    <string name="steamgriddb_scrape_type_title">Категория материала</string>
+    <string name="steamgriddb_scrape_type_desc">Переключение между обложками, баннерами, логотипами и иконками</string>
+    <string name="steamgriddb_scrape_game_title">Найденная игра</string>
+    <string name="steamgriddb_scrape_game_desc">Перебирать подходящие названия игр</string>
+    <string name="steamgriddb_scrape_apply_title">Применить обложку</string>
+    <string name="steamgriddb_scrape_apply_desc">Скачать и установить как фон раскладки</string>
+    <string name="steamgriddb_scrape_images_section">Доступные материалы</string>
+    <string name="steamgriddb_scrape_search_placeholder">например, Half-Life 2</string>
+    <string name="steamgriddb_scrape_type_grid">Сетка</string>
+    <string name="steamgriddb_scrape_type_hero">Баннер</string>
+    <string name="steamgriddb_scrape_type_logo">Логотип</string>
+    <string name="steamgriddb_scrape_type_icon">Иконка</string>
+    <string name="steamgriddb_scrape_searching_games">Поиск игр</string>
+    <string name="steamgriddb_scrape_loading_images">Загрузка изображений</string>
+    <string name="steamgriddb_scrape_no_games_found">Игры не найдены.</string>
+    <string name="steamgriddb_scrape_no_images_found">Изображения этого типа не найдены.</string>
+    <string name="steamgriddb_scrape_downloading">Загрузка изображения</string>
+    <string name="steamgriddb_error_offline_title">Нет подключения</string>
+    <string name="steamgriddb_error_offline_message">Нет подключения к интернету. Проверьте соединение и повторите попытку.</string>
+    <string name="steamgriddb_error_rate_limited_title">Превышен лимит запросов</string>
+    <string name="steamgriddb_error_rate_limited_message">Лимит запросов превышен. Повторите попытку позже.</string>
+    <string name="steamgriddb_error_unreachable_title">SteamGridDB недоступен</string>
+    <string name="steamgriddb_error_unreachable_message">SteamGridDB сейчас недоступен или не работает. Повторите попытку позже.</string>
+    <string name="steamgriddb_error_invalid_token_title">Неверный API-ключ</string>
+    <string name="steamgriddb_error_invalid_token_message">API-ключ SteamGridDB недействителен, отсутствует или не авторизован. Проверьте токен в настройках.</string>
+    <string name="steamgriddb_error_api_title">Ошибка API SteamGridDB</string>
+    <string name="steamgriddb_error_generic_title">Ошибка</string>
+    <string name="steamgriddb_error_generic_message">Произошла непредвиденная ошибка. Повторите попытку.</string>
+    <string name="steamgriddb_error_dismiss">ОК</string>
+
+    <!-- Game Focus -->
+    <string name="focus_change_artwork_title">Изменить обложку</string>
+
+    <!-- Touchpad settings -->
+    <string name="keyboard_mode_ergo">Эрго</string>
+    <string name="keyboard_mode_full">Полная</string>
+    <string name="touchpad_mode_mouse">Мышь</string>
+    <string name="touchpad_mode_touch">Касание</string>
+    <string name="settings_touchpad_title">Настройки тачпада</string>
+    <string name="settings_section_relative_mouse">Режим относительной мыши</string>
+    <string name="settings_section_absolute_touch">Режим абсолютных касаний</string>
+    <string name="cd_touchpad_collapse">Свернуть тачпад</string>
+    <string name="cd_touchpad_settings">Настройки тачпада</string>
+    <string name="settings_touchpad_tap_to_click">Касание для клика</string>
+    <string name="settings_touchpad_tap_to_click_desc">Одиночное касание работает как левый клик мыши</string>
+    <string name="settings_touchpad_two_finger_tap">Касание двумя пальцами</string>
+    <string name="settings_touchpad_two_finger_tap_desc">Касание двумя пальцами работает как правый клик мыши</string>
+    <string name="settings_touchpad_three_finger_tap">Касание тремя пальцами</string>
+    <string name="settings_touchpad_three_finger_tap_desc">Касание тремя пальцами работает как средний клик мыши</string>
+    <string name="settings_touchpad_tap_drag">Касание с перетаскиванием</string>
+    <string name="settings_touchpad_tap_drag_desc">Дважды коснитесь и удерживайте, чтобы перетаскивать элементы</string>
+    <string name="settings_touchpad_two_finger_scroll">Прокрутка двумя пальцами</string>
+    <string name="settings_touchpad_two_finger_scroll_desc">Проведите двумя пальцами вертикально, чтобы прокрутить экран</string>
+    <string name="settings_touchpad_natural_scroll">Естественная прокрутка</string>
+    <string name="settings_touchpad_natural_scroll_desc">Прокручивать содержимое вместе с движением пальцев</string>
+    <string name="settings_touchpad_scroll_speed">Скорость прокрутки</string>
+    <string name="settings_touchpad_scroll_speed_desc">Настроить множитель чувствительности прокрутки</string>
+    <string name="settings_touchpad_mouse_4_5">Включить кнопки 4/5 мыши</string>
+    <string name="settings_touchpad_mouse_4_5_desc">Показывать физические кнопки «Назад» (M4) и «Вперёд» (M5) в верхних углах</string>
+    <string name="settings_touchpad_sensitivity">Скорость указателя</string>
+    <string name="settings_touchpad_sensitivity_desc">Настроить множитель чувствительности курсора</string>
+    <string name="settings_touchpad_haptics">Тактильная отдача</string>
+    <string name="settings_touchpad_haptics_desc">Слегка вибрировать при кликах и жестах</string>
+    <string name="settings_touchpad_mirroring">Зеркалирование в тачпаде</string>
+    <string name="settings_touchpad_mirroring_desc">Показывать верхний дисплей внутри области тачпада</string>
+    <string name="settings_touchpad_mirror_dim">Уровень затемнения зеркала</string>
+ 
+    <string name="settings_touchpad_m4_label">M4</string>
+    <string name="settings_touchpad_m5_label">M5</string>
+    <string name="cd_touchpad_relative_mouse_mode">Режим относительной мыши</string>
+    <string name="cd_touchpad_absolute_touch_mode">Режим абсолютных касаний</string>
+    <string name="cd_touchpad_toggle_mirroring">Показать/скрыть зеркалирование в тачпаде</string>
+    <string name="help_touchpad_settings_mirror_dim_desc">Настраивает наложение яркости зеркального экрана внутри тачпада.</string>
+    <string name="help_touchpad_settings_sensitivity_desc">Настраивает множитель скорости курсора в режиме относительной мыши.</string>
+    <string name="help_touchpad_settings_scroll_speed_desc">Настраивает чувствительность и скорость прокрутки двумя пальцами.</string>
+
+    <string name="layout_settings_touchpad_enable">Включить фоновый тачпад</string>
+    <string name="layout_settings_touchpad_enable_desc">Использовать свободное пространство холста как тачпад относительной мыши</string>
+    <string name="macropad_touchpad_conflict_projection_body">При включении фонового тачпада проекция касаний отключится для всех окон этой раскладки.</string>
+    <string name="macropad_projection_conflict_touchpad_title">Отключить фоновый тачпад?</string>
+    <string name="macropad_projection_conflict_touchpad_body">При включении проекции касаний фоновый тачпад этой раскладки отключится.</string>
+    <string name="layout_settings_touchpad_incompatible_warning">Несовместимо с активной проекцией касаний</string>
+    <string name="settings_section_pointer_speed">Скорость указателя</string>
+    <string name="settings_section_gestures">Жесты и действия</string>
+    <string name="settings_section_feedback">Тактильная отдача</string>
+    <string name="config_export_include_backgrounds">Включить фоновые изображения</string>
+
+    <!-- Megingiard Integration API / Home Screen -->
+    <string name="integration_home_active_profile">Активный профиль управления</string>
+    <string name="integration_home_hovered_game">Выбранная игра/приложение</string>
+    <string name="integration_home_no_profile_active">Нет активного профиля</string>
+    <string name="integration_home_linked_profile">Связанный профиль</string>
+    <string name="integration_home_edit_layout">Изменить</string>
+    <string name="integration_home_create_profile">Создать</string>
+    <string name="integration_home_link_existing">Связать</string>
+    <string name="integration_home_no_unassigned_profiles">Нет непривязанных профилей</string>
+    <string name="integration_home_no_profiles">Профили недоступны</string>
+    <string name="integration_home_profile_already_linked_to">Связан: %1$s</string>
+    <string name="integration_home_relink_dialog_title">Перепривязать профиль?</string>
+    <string name="integration_home_relink_dialog_message">Профиль «%1$s» сейчас связан с «%2$s». Привязка к «%3$s» перезапишет предыдущую связь. Продолжить?</string>
+    <string name="integration_home_relink_dialog_confirm">Перепривязать</string>
+    <string name="integration_home_relink_dialog_cancel">Отмена</string>
+    <string name="integration_home_new_profile">Новый профиль</string>
+    <string name="integration_home_default_layout">По умолчанию</string>
+    <string name="integration_home_hero_idle_title">Центр управления Megingiard</string>
+    <string name="integration_home_hero_idle_subtitle">Выберите игру на верхнем экране или запустите инструменты компаньона ниже.</string>
+    <string name="integration_home_launch_controls">Показать</string>
+    <string name="integration_home_macropad_desc">Геймпад и макросы</string>
+    <string name="integration_home_touchpad_desc">Мышь / проекция касаний</string>
+    <string name="integration_home_keyboard_desc">Виртуальная клавиатура</string>
+    <string name="integration_home_tool_macropad">Активный профиль</string>
+    <string name="integration_home_tool_touchpad">Тачпад</string>
+    <string name="integration_home_tool_keyboard">Клавиатура</string>
+    <string name="integration_home_tool_settings">Настройки</string>
+    <string name="integration_home_settings_desc">Приложение и система</string>
+    <string name="quick_menu_show_dashboard">Центр</string>
+    <string name="quick_menu_show_macropad">Игровой профиль</string>
+    <string name="quick_menu_auto_mode">Автопереключение</string>
+    <string name="toast_auto_switch_off">Автопереключение: выкл.</string>
+    <string name="toast_anchor_conflict_two">Конфликт якорей: «%1$s» и «%2$s» совпадают</string>
+    <string name="toast_anchor_conflict_multiple">Конфликт якорей: совпадают %1$s</string>
+
+    <!-- MacroPad Editor Auto Switch Reactivation Modal -->
+    <string name="macropad_reactivate_auto_switch_title">Повторно включить автопереключение?</string>
+    <string name="macropad_reactivate_auto_switch_message">Автопереключение было отключено в редакторе MacroPad. Включить его снова?</string>
+    <string name="macropad_reactivate_auto_switch_confirm">Включить автопереключение</string>
+    <string name="macropad_reactivate_auto_switch_confirm_desc">Восстановить автоматическое переключение профилей и раскладок</string>
+    <string name="macropad_reactivate_auto_switch_dismiss">Оставить автопереключение выключенным</string>
+    <string name="macropad_reactivate_auto_switch_dismiss_desc">Остаться в ручном режиме профилей</string>
+
+    <!-- Update Check Strings -->
+    <string name="settings_update_available_short">Доступно обновление</string>
+    <string name="settings_up_to_date">У вас последняя версия!</string>
+    <string name="settings_check_failed">Ошибка проверки</string>
+    <string name="settings_auto_update_check">Автоматическая проверка обновлений</string>
+    <string name="settings_check_for_updates">Проверить обновления</string>
+    <string name="settings_update_available_banner">Доступно обновление: %1$s</string>
+    <string name="settings_update_available_banner_desc">Новая версия доступна на GitHub Releases</string>
+    <string name="settings_update_now_btn">Обновить</string>
+
+    <!-- Update Prompt Dialog -->
+    <string name="update_dialog_title">Доступно обновление (%1$s)</string>
+    <string name="update_dialog_message">Версия %1$s доступна на GitHub Releases.\n\nСоздать резервную копию конфигурации перед открытием страницы загрузки?</string>
+    <string name="update_dialog_btn_backup_and_open">Создать копию и открыть ссылку</string>
+    <string name="update_dialog_backup_and_open_desc">Экспортировать настройки в файл резервной копии и открыть GitHub Releases в браузере</string>
+    <string name="update_dialog_btn_open_directly">Открыть ссылку напрямую</string>
+    <string name="update_dialog_open_directly_desc">Открыть страницу загрузки GitHub Releases в браузере без резервной копии</string>
+
+    <!-- Settings card description -->
+    <string name="help_settings_auto_update_desc">Если включено, Megingiard раз в 24 часа незаметно проверяет новые выпуски. При обнаружении обновления можно создать резервную копию настроек и открыть страницу выпуска в браузере по умолчанию на верхнем дисплее.</string>
+
+    <!-- Gamepad Action Buttons -->
+    <string name="gamepad_action_save">Сохранить</string>
+    <string name="gamepad_action_check">Проверить</string>
+    <string name="gamepad_action_checking">Проверка</string>
+    <string name="gamepad_action_move">Переместить</string>
+    <string name="gamepad_action_moving">Перемещение</string>
+    <string name="gamepad_action_resizing">Изменение размера</string>
+    <string name="gamepad_action_delete">Удалить</string>
+    <string name="gamepad_action_copy">Копировать</string>
+    <string name="gamepad_action_clear">Очистить</string>
+    <string name="gamepad_action_unlink">Отвязать</string>
+    <string name="gamepad_action_enable">Включить</string>
+    <string name="gamepad_action_custom_color">Свой цвет</string>
+    <string name="gamepad_action_select">Выбрать</string>
+    <string name="gamepad_slider_fine_adjustment_toast">Удерживайте L2 для точной настройки</string>
+    <string name="macropad_picker_visual_keyboard_title">Выбрать клавишу клавиатуры</string>
+    <string name="macropad_picker_keyboard_nav_title">Навигация и дополнительные</string>
+    <string name="macropad_picker_visual_gamepad_title">Выбрать кнопку геймпада</string>
+    <string name="macropad_picker_visual_mouse_title">Выбрать действие мыши</string>
+    <string name="macropad_picker_mirror_title">Выбрать действие зеркалирования</string>
+    <string name="macropad_picker_tools_title">Выбрать действие инструмента</string>
+    <string name="macropad_picker_layout_title">Выбрать действие раскладки</string>
+    <string name="macropad_mouse_btn_left">Левый клик</string>
+    <string name="macropad_mouse_btn_left_desc">Основная кнопка мыши</string>
+    <string name="macropad_mouse_btn_right">Правый клик</string>
+    <string name="macropad_mouse_btn_right_desc">Дополнительная контекстная кнопка</string>
+    <string name="macropad_mouse_btn_middle">Средний клик</string>
+    <string name="macropad_mouse_btn_middle_desc">Кнопка колеса прокрутки</string>
+    <string name="macropad_mouse_btn_back">Назад (кнопка 4 мыши)</string>
+    <string name="macropad_mouse_btn_back_desc">Переход назад</string>
+    <string name="macropad_mouse_btn_forward">Вперёд (кнопка 5 мыши)</string>
+    <string name="macropad_mouse_btn_forward_desc">Переход вперёд</string>
+    <string name="macropad_mouse_btn_scroll_desc">Вертикальная полоса колеса прокрутки</string>
+    <string name="macropad_mouse_btn_trackpoint_desc">Аналоговый указатель мыши</string>
+    <string name="macropad_action_mirror_play_stop_desc">Запустить или остановить поток на дополнительный экран</string>
+    <string name="macropad_action_mirror_freeze_desc">Заморозить или возобновить захват зеркала</string>
+    <string name="macropad_action_mirror_viewport_edit_desc">Настроить масштаб, панорамирование и обрезку зеркала</string>
+    <string name="macropad_action_mirror_touch_projection_desc">Проецировать касания напрямую на зеркальный дисплей</string>
+    <string name="macropad_action_fullscreen_mouse_desc">Открыть полноэкранное наложение виртуального тачпада</string>
+    <string name="macropad_action_fullscreen_keyboard_desc">Открыть полноэкранное наложение виртуальной клавиатуры</string>
+    <string name="macropad_action_screenshot_top_desc">Сделать и сохранить скриншот верхнего дисплея</string>
+    <string name="macropad_action_screenshot_bottom_desc">Сделать и сохранить скриншот нижнего дисплея</string>
+    <string name="macropad_action_screenshot_both_desc">Сделать скриншоты обоих дисплеев и сохранить их объединённым изображением</string>
+    <string name="macropad_action_layout_next_desc">Переключиться на следующую раскладку активного профиля</string>
+    <string name="macropad_action_layout_previous_desc">Переключиться на предыдущую раскладку активного профиля</string>
+    <string name="macropad_action_profile_switcher_desc">Открыть наложение выбора профиля</string>
+    <string name="macropad_gamepad_btn_mode">Домой</string>
+    <string name="macropad_gamepad_btn_dpad_up">D-Pad вверх</string>
+    <string name="macropad_gamepad_btn_dpad_down">D-Pad вниз</string>
+    <string name="macropad_gamepad_btn_dpad_left">D-Pad влево</string>
+    <string name="macropad_gamepad_btn_dpad_right">D-Pad вправо</string>
+    <string name="macropad_gamepad_btn_dpad_up_left">D-Pad вверх-влево</string>
+    <string name="macropad_gamepad_btn_dpad_up_right">D-Pad вверх-вправо</string>
+    <string name="macropad_gamepad_btn_dpad_down_left">D-Pad вниз-влево</string>
+    <string name="macropad_gamepad_btn_dpad_down_right">D-Pad вниз-вправо</string>
+    <string name="macropad_gamepad_btn_ls_up">Левый стик вверх</string>
+    <string name="macropad_gamepad_btn_ls_down">Левый стик вниз</string>
+    <string name="macropad_gamepad_btn_ls_left">Левый стик влево</string>
+    <string name="macropad_gamepad_btn_ls_right">Левый стик вправо</string>
+    <string name="macropad_gamepad_btn_ls_up_left">Левый стик вверх-влево</string>
+    <string name="macropad_gamepad_btn_ls_up_right">Левый стик вверх-вправо</string>
+    <string name="macropad_gamepad_btn_ls_down_left">Левый стик вниз-влево</string>
+    <string name="macropad_gamepad_btn_ls_down_right">Левый стик вниз-вправо</string>
+    <string name="macropad_gamepad_btn_rs_up">Правый стик вверх</string>
+    <string name="macropad_gamepad_btn_rs_down">Правый стик вниз</string>
+    <string name="macropad_gamepad_btn_rs_left">Правый стик влево</string>
+    <string name="macropad_gamepad_btn_rs_right">Правый стик вправо</string>
+    <string name="macropad_gamepad_btn_rs_up_left">Правый стик вверх-влево</string>
+    <string name="macropad_gamepad_btn_rs_up_right">Правый стик вверх-вправо</string>
+    <string name="macropad_gamepad_btn_rs_down_left">Правый стик вниз-влево</string>
+    <string name="macropad_gamepad_btn_rs_down_right">Правый стик вниз-вправо</string>
+
+    <!-- Gamepad Settings Screen -->
+    <string name="privd_deadzone_summary">Левый: %1$d%% • Правый: %2$d%%</string>
+    <string name="settings_steamgriddb_token_configured">API-токен настроен (%1$s…)</string>
+    <string name="settings_accent_custom_title">Свой акцентный цвет</string>
+    <string name="settings_accent_custom_desc">Настроить оттенок, насыщенность и яркость</string>
+    <string name="settings_color_hue">Оттенок</string>
+    <string name="settings_color_hue_desc">Настроить угол оттенка</string>
+    <string name="settings_color_saturation">Насыщенность</string>
+    <string name="settings_color_saturation_desc">Настроить интенсивность цвета</string>
+    <string name="settings_color_brightness_desc">Настроить светлоту цвета</string>
+    <string name="settings_color_opacity_desc">Настроить непрозрачность цвета</string>
+    <string name="settings_color_save_title">Сохранить акцентный цвет</string>
+    <string name="settings_color_save_desc">Применить и сохранить этот акцентный цвет</string>
+    <string name="settings_config_import_card_desc">Восстановить конфигурацию из существующей резервной копии .mgrd</string>
+    <string name="settings_update_available_tag">Доступно обновление: %1$s</string>
+    <string name="settings_app_version">Версия %1$s</string>
+
+    <!-- MacroPad Editor Screen -->
+    <string name="macropad_editor_active_profile_desc">Текущий активный профиль</string>
+    <string name="macropad_editor_edit_profile_title">Изменить профиль</string>
+    <string name="macropad_editor_edit_profile_desc">Настроить имя, отвязку и удаление</string>
+    <string name="macropad_editor_new_profile_desc">Создать новый профиль с пользовательскими раскладками и макросами</string>
+    <string name="macropad_editor_duplicate_profile_desc">Создать полную копию «%1$s» со всеми раскладками и ресурсами</string>
+    <string name="macropad_editor_reorder_profiles_desc">Изменить порядок профилей в переключателе</string>
+    <string name="macropad_editor_delete_profile_desc">Навсегда удалить «%1$s» и все его раскладки</string>
+    <string name="macropad_editor_active_layout_desc">Активная раскладка в «%1$s»</string>
+    <string name="macropad_editor_none">Нет</string>
+    <string name="macropad_editor_edit_layout_title">Изменить раскладку</string>
+    <string name="macropad_editor_edit_layout_desc">Настроить имя, цвета оформления, тачпад и удаление</string>
+    <string name="macropad_editor_new_layout_desc">Добавить новую раскладку кнопок в этот профиль</string>
+    <string name="macropad_editor_appearance_title">Оформление и цвета раскладки</string>
+    <string name="macropad_editor_touchpad_desc">Настроить фоновый тачпад и окна проекции касаний</string>
+    <string name="macropad_editor_duplicate_layout_desc">Дублировать активную раскладку внутри этого профиля</string>
+    <string name="macropad_editor_duplicate_button_desc">Дублировать эту кнопку в активной раскладке</string>
+    <string name="macropad_editor_copy_layout_desc">Скопировать эту раскладку в другой профиль</string>
+    <string name="macropad_editor_copy_button_to_layout_desc">Скопировать эту кнопку в другую раскладку</string>
+    <string name="macropad_editor_reorder_layouts_desc">Изменить порядок раскладок в этом профиле</string>
+    <string name="macropad_editor_delete_layout_desc">Удалить «%1$s» из этого профиля</string>
+    <string name="macropad_editor_delete_button_desc">Удалить «%1$s» из этой раскладки</string>
+    <string name="macropad_editor_edit_button_positions">Позиция и размер кнопок</string>
+    <string name="macropad_editor_edit_button_positions_card_desc">Перемещайте и изменяйте размер кнопок касанием или с точностью D-pad</string>
+    <string name="macropad_editor_adjust_position_size">Настроить позицию и размер</string>
+    <string name="macropad_editor_adjust_position_size_value">%1$s×%2$s px • X: %3$d%% Y: %4$d%%</string>
+    <string name="macropad_button_dimension_format">%1$s×%2$s px</string>
+    <string name="macropad_editor_move_buttons_info">Перетаскивайте кнопки или изменяйте их размер прямо на нижнем экране либо выберите кнопку ниже, чтобы перемещать её с помощью D-pad (удерживайте R2 для изменения размера, L2 — для шага в 1 px).</string>
+    <string name="macropad_editor_manage_buttons">Управление кнопками</string>
+    <string name="macropad_editor_reorder_buttons">Изменить порядок кнопок</string>
+    <string name="macropad_editor_reorder_buttons_enabled_desc">Используйте элементы управления, чтобы изменить порядок списка кнопок</string>
+    <string name="macropad_editor_reorder_buttons_disabled_desc">Выберите кнопку, чтобы изменить её конфигурацию</string>
+    <string name="macropad_editor_snap_grid">Режим привязки к сетке</string>
+    <string name="macropad_editor_snap_grid_desc">Показывать сетку выравнивания на холсте</string>
+    <string name="macropad_editor_snap_alignment">Привязка к выравниванию</string>
+    <string name="macropad_editor_snap_alignment_desc">Магнитно привязывать центры кнопок к другим кнопкам</string>
+    <string name="macropad_editor_grid_off_label">Выкл.</string>
+    <string name="macropad_editor_grid_rectangular_label">Прямоугольная</string>
+    <string name="macropad_editor_grid_radial_label">Радиальная</string>
+    <string name="macropad_editor_create_button_desc">Создать и настроить новую интерактивную кнопку</string>
+    <string name="macropad_editor_no_buttons_in_layout">В этой раскладке пока нет кнопок.</string>
+    <string name="macropad_editor_open_timeline_title">Создать новый макрос</string>
+    <string name="macropad_editor_open_timeline_desc">Создавать, записывать и редактировать последовательности ввода с таймингами</string>
+    <string name="macropad_editor_no_macros_desc">Создавать и редактировать последовательности ввода макросов</string>
+    <string name="macropad_macro_step_count_single">1 шаг</string>
+    <string name="macropad_macro_step_count_multiple">Шагов: %1$d</string>
+
+    <!-- Layout Settings Editor -->
+    <string name="macropad_editor_color_palette_desc">Выберите стандартную, акцентную или свою палитру</string>
+    <string name="macropad_editor_color_wheel_desc">Открыть цветовой круг или недавнюю палитру</string>
+    <string name="macropad_editor_section_visibility_behavior">Видимость и поведение</string>
+
+    <!-- Background Settings Editor -->
+    <string name="macropad_editor_section_artwork_source">Источник обложки</string>
+    <string name="macropad_editor_bg_steamgriddb_desc">Искать баннеры и постеры игр в SteamGridDB</string>
+    <string name="macropad_editor_bg_storage_desc">Выберите изображение из хранилища устройства</string>
+    <string name="macropad_editor_remove_bg_image">Удалить фоновое изображение</string>
+    <string name="macropad_editor_remove_bg_image_desc">Удалить фоновое изображение из этой раскладки</string>
+    <string name="macropad_editor_remove_mask_image">Удалить изображение маски</string>
+    <string name="macropad_editor_remove_mask_image_desc">Удалить изображение маски из этой раскладки</string>
+
+    <!-- Pad Button Edit Dialog -->
+    <string name="macropad_btn_shape_desc">Геометрия колпачка интерактивной кнопки</string>
+    <string name="macropad_btn_haptic_desc">Вибрация при касании</string>
+    <string name="macropad_btn_haptic_duration_desc">Длительность в миллисекундах</string>
+    <string name="macropad_btn_haptic_amplitude_desc">Мощность вибромотора в процентах</string>
+    <string name="macropad_picker_label_key_desc">Клавиша клавиатуры для отправки</string>
+    <string name="macropad_picker_label_mod_desc">Необязательная клавиша-модификатор</string>
+    <string name="macropad_picker_label_button_desc">Кнопка геймпада для нажатия</string>
+    <string name="macropad_picker_label_extra_desc">Необязательная кнопка комбинации</string>
+    <string name="macropad_picker_mouse_button_desc">Клик мыши для имитации</string>
+    <string name="macropad_picker_macro_desc">Сохранённая последовательность макроса для запуска</string>
+    <string name="macropad_picker_macro_create_info_title">Создание макроса</string>
+    <string name="macropad_picker_macro_create_info_desc">Чтобы создать новый макрос, сначала соберите или запишите его в меню макросов или через быстрые действия.</string>
+    <string name="macropad_picker_macro_empty_title">Макросы недоступны</string>
+    <string name="macropad_btn_color_layout_default_desc">Наследовать цвет по умолчанию для всей раскладки</string>
+
+    <!-- Macro Step Edit Dialog -->
+    <string name="macro_step_action_type_title">Тип действия шага</string>
+    <string name="macro_step_action_type_desc">Сигнал ввода, передаваемый при выполнении макроса</string>
+    <string name="macro_step_gamepad_button_title">Кнопка геймпада</string>
+    <string name="macro_step_gamepad_button_desc">Целевой код клавиши или триггер контроллера</string>
+    <string name="macro_step_target_stick_title">Целевой стик</string>
+    <string name="macro_step_target_stick_desc">Выберите левый или правый аналоговый стик</string>
+    <string name="macro_step_stick_deflection_desc">Процент отклонения стика</string>
+    <string name="macropad_macro_step_trigger_left">L2 (левый триггер)</string>
+    <string name="macropad_macro_step_trigger_right">R2 (правый триггер)</string>
+    <string name="macropad_macro_step_path_summary_trigger">Триггер: %1$s</string>
+    <string name="macro_step_target_trigger_title">Целевой триггер</string>
+    <string name="macro_step_target_trigger_desc">Выберите аналоговый триггер L2 (левый) или R2 (правый)</string>
+    <string name="macro_step_trigger_pressure_title">Сила нажатия триггера</string>
+    <string name="macro_step_trigger_pressure_desc">Глубина нажатия аналогового триггера в процентах</string>
+    <string name="privd_recording_physical_trigger_l_badge">L2 %1$d%%</string>
+    <string name="privd_recording_physical_trigger_r_badge">R2 %1$d%%</string>
+
+    <!-- Dialogs & Overlays -->
+    <string name="macropad_cutout_rename_title">Переименовать окно</string>
+    <string name="macropad_cutout_rename_desc">Изменить отображаемое имя этой области зеркалирования</string>
+    <string name="macropad_icon_picker_empty_desc">Попробуйте другое ключевое слово</string>
+    <string name="steamgriddb_empty_games_desc">Попробуйте другое название игры</string>
+    <string name="steamgriddb_empty_images_desc">Изображения этой категории не найдены</string>
+    <string name="steamgriddb_cd_error_thumbnail">Ошибка загрузки миниатюры</string>
+    <string name="macro_timeline_list_empty_desc">Добавьте шаг или запишите последовательности ввода</string>
+
+    <!-- Gamepad Core Components -->
+    <string name="gamepad_previous">Назад</string>
+    <string name="gamepad_next">Далее</string>
+    <string name="gamepad_toggle_on">ВКЛ</string>
+    <string name="gamepad_toggle_off">ВЫКЛ</string>
+    <string name="gamepad_color_option">Вариант цвета %1$d</string>
+    <string name="gamepad_color_selected">Выбрано</string>
+    <string name="gamepad_search_placeholder">Поиск</string>
+    <string name="gamepad_search_clear">Очистить поиск</string>
+    <string name="gamepad_category_all">Все</string>
+    <string name="gamepad_prompt_select">Выбрать</string>
+    <string name="quick_menu_layouts_count">Раскладок: %1$d</string>
+    <string name="quick_menu_buttons_count">Кнопок: %1$d</string>
+
+    <string name="macropad_editor_create_profile_title">Создать профиль</string>
+    <string name="macropad_editor_create_profile_desc">Сохранить и активировать этот новый профиль MacroPad</string>
+    <string name="macropad_editor_create_layout_title">Создать раскладку</string>
+    <string name="macropad_editor_create_layout_desc">Добавить эту новую раскладку кнопок в активный профиль</string>
+    <string name="macropad_editor_save_layout_title">Сохранить раскладку</string>
+    <string name="macropad_editor_profile_name_desc">Название этого профиля в переключателе</string>
+    <string name="macropad_editor_edit_profile_name_desc">Переименовать этот профиль</string>
+    <string name="macropad_editor_layout_name_desc">Название этой раскладки кнопок</string>
+    <string name="macropad_editor_button_label_desc">Текст, отображаемый на колпачке кнопки</string>
+    <string name="macropad_editor_button_label_placeholder">например, A, Сохранить, Турбо</string>
+    <string name="profile_settings_name_placeholder">например, название игры / приложения</string>
+    <string name="quick_menu_layout_name_placeholder">например, По умолчанию, Бой, Меню</string>
+    <string name="profile_settings_search_apps_desc">Фильтровать установленные приложения по имени или пакету</string>
+    <string name="profile_settings_search_apps_placeholder">Поиск приложений</string>
+    <string name="macropad_icon_picker_search_placeholder">Поиск значков</string>
+    <string name="macropad_icon_picker_filled_desc">Переключение между залитыми и контурными вариантами значков</string>
+    <string name="gamepad_action_create">Создать</string>
+    <string name="gamepad_action_confirm">Подтвердить</string>
+    <string name="macropad_profile_delete_confirm_title">Действительно удалить «%1$s»?</string>
+    <string name="macropad_layout_delete_confirm_title">Действительно удалить «%1$s»?</string>
+    <string name="macropad_button_delete_confirm_title">Действительно удалить эту кнопку?</string>
+    <string name="macropad_macro_delete_confirm_title">Действительно удалить «%1$s»?</string>
+    <string name="macropad_editor_bg_delete_confirm_title">Удалить фоновое изображение?</string>
+    <string name="macropad_editor_mask_delete_confirm_title">Удалить изображение маски?</string>
+    <string name="macropad_profile_unlink_app">Отвязать приложение/игру</string>
+    <string name="macropad_profile_unlink_app_confirm_title">Действительно отвязать от «%1$s»?</string>
+    <string name="macropad_profile_unlink_app_desc">Удалить связь с %1$s</string>
+    <string name="macropad_profile_no_app_linked">К этому профилю не привязано приложение или игра</string>
+    <string name="macropad_profile_unlinked_toast">Приложение отвязано от «%1$s»</string>
+    <string name="macropad_profile_deleted_toast">Профиль «%1$s» удалён</string>
+    <string name="macropad_profile_cannot_delete_last_toast">Последний профиль нельзя удалить</string>
+    <string name="macropad_profile_duplicated_toast">Профиль «%1$s» скопирован и выбран</string>
+    <string name="macropad_layout_deleted_toast">Раскладка «%1$s» удалена</string>
+    <string name="macropad_layout_cannot_delete_last_toast">Последнюю раскладку нельзя удалить</string>
+    <string name="macropad_layout_duplicated_toast">Раскладка «%1$s» скопирована и выбрана</string>
+    <string name="macropad_layout_copied_toast">Раскладка успешно скопирована!</string>
+    <string name="macropad_button_deleted_toast">Кнопка удалена</string>
+    <string name="macropad_button_copied_toast">Кнопка успешно скопирована!</string>
+    <string name="macropad_macro_deleted_toast">Макрос «%1$s» удалён</string>
+    <string name="macropad_editor_save_button_colors_title">Сохранить цвета кнопок по умолчанию</string>
+    <string name="macropad_editor_save_button_colors_desc">Применить и сохранить обновлённые цвета кнопок по умолчанию</string>
+    <string name="macropad_editor_create_button_title">Создать кнопку</string>
+    <string name="macropad_editor_save_button_title">Сохранить кнопку</string>
+    <string name="macropad_editor_save_button_desc">Применить и сохранить изменения этой кнопки</string>
+    <string name="macropad_editor_save_macro_title">Сохранить макрос</string>
+    <string name="macropad_editor_save_macro_desc">Применить и сохранить изменения последовательности макроса</string>
+    <string name="macropad_editor_save_step_title">Сохранить шаг</string>
+    <string name="macropad_editor_save_step_desc">Применить и сохранить изменения этого шага макроса</string>
+    <string name="macropad_editor_create_step_title">Добавить шаг</string>
+    <string name="macropad_editor_create_step_desc">Добавить новый шаг в последовательность макроса</string>
+    <string name="macropad_editor_save_layout_desc">Применить и сохранить конфигурацию оформления раскладки</string>
+    <string name="macropad_editor_new_layout_default_name">Новая раскладка</string>
+    <string name="macropad_editor_new_button_default_label">Новая кнопка</string>
+    <string name="macropad_editor_button_preview_text">Подпись</string>
+    <string name="gamepad_action_save_and_exit">Сохранить и выйти</string>
+    <string name="gamepad_action_save_and_exit_desc">Применить и сохранить изменения</string>
+    <string name="gamepad_action_discard_and_exit">Сбросить и выйти</string>
+    <string name="gamepad_action_discard_and_exit_desc">Отменить изменения и выйти</string>
+    <string name="gamepad_action_discard">Сбросить</string>
+    <string name="macropad_editor_color_preview_title">Предпросмотр стиля</string>
+    <string name="macropad_editor_color_preview_desc">Сохранённое оформление в сравнении с текущими изменениями</string>
+    <string name="macropad_editor_color_wheel_undo_title">Отменить изменения цвета</string>
+    <string name="macropad_editor_color_wheel_undo_desc">Вернуть исходный цвет (%1$s)</string>
+    <string name="macropad_editor_color_wheel_undo_desc_no_changes">Цвет не изменялся</string>
+    <!-- Quick Actions -->
+    <string name="quick_actions_title">Действия</string>
+    <string name="quick_action_edit_buttons">Расположить кнопки</string>
+    <string name="quick_action_edit_buttons_desc">Перемещать, изменять размер и позицию кнопок MacroPad визуально</string>
+    <string name="macropad_action_switch_to_layout">Переключиться на раскладку</string>
+    <string name="macropad_action_switch_to_layout_desc">Перейти напрямую к определённой раскладке активного профиля</string>
+    <string name="macropad_display_switch_to_layout">Раскладка: %1$s</string>
+    <string name="macropad_switch_layout_target_title">Целевая раскладка</string>
+    <string name="macropad_switch_layout_target_desc">Выберите раскладку этого профиля для активации</string>
+    <string name="macropad_switch_layout_hold_title">Удерживать для сдвига</string>
+    <string name="macropad_switch_layout_hold_desc">Временно переключиться при удержании и вернуться при отпускании</string>
+    <string name="macropad_switch_layout_not_found_toast">Целевая раскладка больше не существует</string>
+    <string name="macropad_action_switch_to_profile">Переключиться на профиль</string>
+    <string name="macropad_action_switch_to_profile_desc">Перейти напрямую к определённому профилю</string>
+    <string name="macropad_display_switch_to_profile">Профиль: %1$s</string>
+    <string name="macropad_switch_profile_target_title">Целевой профиль</string>
+    <string name="macropad_switch_profile_target_desc">Выберите профиль для активации</string>
+    <string name="macropad_switch_profile_not_found_toast">Целевой профиль больше не существует</string>
+    <string name="macropad_button_missing_target_badge">Цель отсутствует</string>
+    <string name="macropad_action_switch_to_hub">Переключиться в центр</string>
+    <string name="macropad_action_switch_to_hub_desc">Открыть центр управления на нижнем экране</string>
+    <string name="macropad_action_stop_all_macros">Остановить все макросы</string>
+    <string name="macropad_action_stop_all_macros_desc">Отменить все выполняющиеся макросы и отпустить удерживаемые виртуальные клавиши</string>
+    <string name="macropad_action_group_touch">Касание</string>
+    <string name="macropad_action_group_touch_desc">Коснуться координаты экрана или воспроизвести записанный жест несколькими пальцами</string>
+    <string name="macropad_picker_touch_title">Действие касания</string>
+    <string name="macropad_touch_not_recorded">Не записано</string>
+    <string name="macropad_action_touch_tap">Касание экрана</string>
+    <string name="macropad_action_touch_tap_desc">Коснуться фиксированной координаты на основном экране при удержании</string>
+    <string name="macropad_display_touch_tap">Касание экрана (%1$d%%, %2$d%%)</string>
+    <string name="macropad_touch_tap_record_title">Записать касание экрана</string>
+    <string name="macropad_touch_tap_record_desc">Коснитесь верхнего экрана, чтобы захватить целевую позицию</string>
+    <string name="macropad_action_single_touch_gesture">Одиночный жест касания</string>
+    <string name="macropad_action_single_touch_gesture_desc">Воспроизвести записанный жест одним или несколькими пальцами на основном экране</string>
+    <string name="macropad_display_single_touch_gesture_single_finger">Жест касания (1 палец, %1$s)</string>
+    <string name="macropad_display_single_touch_gesture_multi_finger">Жест касания (пальцев: %1$d, %2$s)</string>
+    <string name="macropad_single_touch_gesture_record_title">Записать жест на экране</string>
+    <string name="macropad_single_touch_gesture_record_desc">Выполните жест одним или несколькими пальцами на верхнем экране; запись завершится, когда все пальцы будут подняты</string>
+    <string name="macropad_single_touch_gesture_summary_single_finger">1 палец · %1$s</string>
+    <string name="macropad_single_touch_gesture_summary_multi_finger">Пальцев: %1$d · %2$s</string>
+    <string name="macropad_action_group_media">Управление медиа</string>
+    <string name="macropad_action_group_media_desc">Элементы управления воспроизведением и отключение звука</string>
+    <string name="macropad_picker_media_title">Управление медиа</string>
+    <string name="macropad_action_media_play_pause">Воспроизведение / пауза</string>
+    <string name="macropad_action_media_play_pause_desc">Переключить воспроизведение или паузу</string>
+    <string name="macropad_action_media_next_track">Следующий трек</string>
+    <string name="macropad_action_media_next_track_desc">Перейти к следующему треку</string>
+    <string name="macropad_action_media_previous_track">Предыдущий трек</string>
+    <string name="macropad_action_media_previous_track_desc">Вернуться к предыдущему треку</string>
+    <string name="macropad_action_media_stop">Остановить воспроизведение</string>
+    <string name="macropad_action_media_stop_desc">Остановить текущее воспроизведение</string>
+    <string name="macropad_action_media_mute">Отключить звук</string>
+    <string name="macropad_action_media_mute_desc">Включить или отключить звук системы</string>
+</resources>
+

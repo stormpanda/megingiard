@@ -198,6 +198,7 @@ internal fun PrimaryOverlayRootContent(
                     AppLanguage.SYSTEM -> Locale.getDefault()
                     AppLanguage.EN -> Locale.ENGLISH
                     AppLanguage.DE -> Locale.GERMAN
+                    AppLanguage.RU -> Locale.forLanguageTag("ru")
                     AppLanguage.ZH_TW -> Locale.TRADITIONAL_CHINESE
                 }
             val config = Configuration(hostContext.resources.configuration)
